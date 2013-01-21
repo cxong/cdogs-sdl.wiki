@@ -1,0 +1,9 @@
+{|
+! !! Trivial !! Wanted !! Desired
+|-
+! Important || (Refactor) || (Stability) || (Killer feature)
+|-
+! Good || (Cleanups) || (Task) || (Enhancement)
+|-
+! Chore || (Obscure) || (Niche) || (Disruptive)
+|}
