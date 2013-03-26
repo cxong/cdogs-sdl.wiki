@@ -50,7 +50,7 @@ Prox mine
 ![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/proxmine.gif)
 
 ## Pages
-[Issue Priority Categories](Issue-Priority-Categories)
+[Issue Priority Categories](wiki/Issue-Priority-Categories)
 
 ## Resources
 **CMake**
