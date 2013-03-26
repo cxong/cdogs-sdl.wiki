@@ -2,7 +2,7 @@ C-Dogs is an arcade shoot-em-up, for up to two local players. Co-op and 1v1 "dog
 
 ![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/game_screen.png)
 
-## [Click here for a walkthrough](Walkthrough)
+## [Click here for a walkthrough](wiki/Walkthrough)
 
 ## Weapons
 Knife
