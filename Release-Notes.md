@@ -1,0 +1,10 @@
+C-Dogs SDL <next version>
+=========================
+* Remove support for OSX
+* Remove support for non-SDL_mixer sound
+* Add user-made campaigns (#45)
+* Add campaign folder navigation
+* Fix game music still playing when exiting to menus (#7)
+* Change music to automatically load anything in the music/ folder (#8)
+* Change options menus by removing some unused options
+* Change config format by removing some unused fields
