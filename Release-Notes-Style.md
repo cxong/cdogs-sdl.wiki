@@ -30,6 +30,7 @@ Example
 
 What (not) to include?
 ======================
+* Changes visible if building from source but not in binary package? No (not publicly visible)
 * New bugs introduced? No (philosophical issue)
 * No publicly visible changes? Don't make a release
 * Refactors? No
