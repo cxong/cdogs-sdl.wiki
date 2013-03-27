@@ -12,5 +12,7 @@ C-Dogs is an arcade shoot-em-up, for up to two local players. Co-op and 1v1 "dog
 **CMake**
 [How to use cmake](http://rachid.koucha.free.fr/tech_corner/cmake_manual.html)
 
+[Release notes format](wiki/Release-Notes-Format)
+
 ## Other Pages
 [Issue Priority Categories](wiki/Issue-Priority-Categories)
