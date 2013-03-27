@@ -16,6 +16,8 @@ Of the following types, grouped by type, and in this order, and in the following
     * Fix (publicly visible) bug ("Fix <bug>")
     * Change feature ("Change <feature changes>")
 
+Changes of the same type should be ordered relative to their impact on users.
+
 Example
 =======
 
