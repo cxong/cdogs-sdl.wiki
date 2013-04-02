@@ -1,12 +1,8 @@
-C-Dogs is an arcade shoot-em-up, for up to two local players. Co-op and 1v1 "dogfights" are available. Customize your player, choose from up to 11 weapons, and try the dozens of user-created campaigns.
+### [Click here for a walkthrough](wiki/Walkthrough)
 
-![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/game_screen.png)
+### [Weapons](wiki/Weapons)
 
-## [Click here for a walkthrough](wiki/Walkthrough)
-
-## [Weapons](wiki/Weapons)
-
-## [Release notes](wiki/Release-Notes)
+### [Release notes](wiki/Release-Notes)
 
 ## Resources
 **CMake**
