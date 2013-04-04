@@ -31,7 +31,7 @@ There are many instructions for installing SDL for visual studio, but unfortunat
 1. Copy the contents of the SDL_1.2.XX subfolder to `C:\dev` (so you should have the folders `C:\dev\include`, `C:\dev\lib` etc.)
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_sdl_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/sdl_copy.png)
-1. For SDL_mixer, copy the contents of the include and lib folders to `C:\dev` (just `SDL_mixer.h` and `SDL_mixer.lib`).
+1. Do the same for SDL_mixer, combining the contents of the include and lib folders. However, you should also copy the contents of those folders to `C:\dev` for CMake's benefit (just `SDL_mixer.h` and `SDL_mixer.lib`).
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_sdl_mixer_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/sdl_mixer_copy.png)
 1. In `C:\dev\lib`, there are `x86` and `x64` versions of the same libraries. Copy the `.lib` files in `x86` to the `lib` folder.
@@ -59,4 +59,8 @@ There are many instructions for installing SDL for visual studio, but unfortunat
 ## Visual Studio
 1. Open `C:\cdogs-sdl\cdogs-sdl.sln`
 1. Set the `cdogs-sdl` project as the startup project
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_vs_startup_project.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/vs_startup_project.png)
 1. Press F5 to compile and run. You are ready to go!
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_vs_debug.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/vs_debug.png)
