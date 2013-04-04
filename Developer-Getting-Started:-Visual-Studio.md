@@ -20,6 +20,10 @@
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_clone_contents.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/clone_contents.png)
 
+1. Right click in `C:\cdogs-sdl` and select "TortoiseGit > Submodule Update" to get the submodules as well (just tinydir).
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_submodule_update.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/submodule_update.png)
+
 ## Install SDL/SDL_mixer development libraries
 There are many instructions for installing SDL for visual studio, but unfortunately CMake's Windows SDL support is quite poor, so these instructions are designed to support CMake as well.
 
@@ -51,3 +55,8 @@ There are many instructions for installing SDL for visual studio, but unfortunat
 1. Click "Generate"; you should now see Visual Studio projects in `C:\cdogs-sdl`.
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_cmake_generate.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/cmake_generate.png)
+
+## Visual Studio
+1. Open `C:\cdogs-sdl\cdogs-sdl.sln`
+1. Set the `cdogs-sdl` project as the startup project
+1. Press F5 to compile and run. You are ready to go!
