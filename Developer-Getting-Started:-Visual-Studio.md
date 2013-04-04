@@ -1,4 +1,3 @@
-
 ## Prerequisites
 - Git client ([TortoiseGit](http://code.google.com/p/tortoisegit/))
 - [CMake](http://www.cmake.org/)
@@ -8,7 +7,7 @@
 
 ## Clone repo
 #### Repo URL: https://github.com/cxong/cdogs-sdl.git
-1. Right-click where you want to clone the repo (e.g. C:\), select "Git Clone..."
+1. Right-click where you want to clone the repo (e.g. `C:\`), select "Git Clone..."
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_git_clone.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/git_clone.png)
 1. In clone dialog, enter the repo URL
@@ -17,6 +16,16 @@
 1. Cloning...
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_clone_progress.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/clone_progress.png)
-1. You should now see the repo contents in C:\cdogs-sdl
+1. You should now see the repo contents in `C:\cdogs-sdl`
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_clone_contents.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/clone_contents.png)
+
+## Install SDL/SDL_mixer development libraries
+There are many instructions for installing SDL for visual studio, but unfortunately CMake's Windows SDL support is quite poor, so these instructions are designed to support CMake as well.
+
+1. Choose a location for the SDL libraries (e.g. `C:\dev`).
+1. Copy the contents of the SDL_1.2.XX subfolder to `C:\dev` (so you should have the folders `C:\dev\include`, `C:\dev\lib` etc.)
+1. Do the same for SDL_mixer, combining the contents of the include and lib folders.
+1. In `C:\dev\lib`, there are `x86` and `x64` versions of the same libraries. Copy the `.lib` files in `x86` to the `lib` folder.
+1. Copy the `.dll` files to the `C:\cdogs-sdl` folder
+1. Create an environment variable `SDLDIR` that points to `C:\dev`
