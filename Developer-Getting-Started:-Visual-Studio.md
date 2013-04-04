@@ -25,7 +25,17 @@ There are many instructions for installing SDL for visual studio, but unfortunat
 
 1. Choose a location for the SDL libraries (e.g. `C:\dev`).
 1. Copy the contents of the SDL_1.2.XX subfolder to `C:\dev` (so you should have the folders `C:\dev\include`, `C:\dev\lib` etc.)
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_sdl_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/sdl_copy.png)
 1. Do the same for SDL_mixer, combining the contents of the include and lib folders.
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_sdl_mixer_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/sdl_mixer_copy.png)
 1. In `C:\dev\lib`, there are `x86` and `x64` versions of the same libraries. Copy the `.lib` files in `x86` to the `lib` folder.
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_sdl_x86_lib_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/sdl_x86_lib_copy.png)
 1. Copy the `.dll` files to the `C:\cdogs-sdl` folder
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_sdl_dll_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/sdl_dll_copy.png)
 1. Create an environment variable `SDLDIR` that points to `C:\dev`
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_sdl_envvar.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/sdl_envvar.png)
