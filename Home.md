@@ -5,6 +5,7 @@
 
 ## Developers
 - [Developer Getting Started: Visual Studio](wiki/Developer-Getting-Started:-Visual-Studio)
+- [Developer Getting Started: Linux](wiki/Developer-Getting-Started:-Linux)
 - CMake
     [How to use cmake](http://rachid.koucha.free.fr/tech_corner/cmake_manual.html)
 - [Release notes style](wiki/Release-Notes-Style)
