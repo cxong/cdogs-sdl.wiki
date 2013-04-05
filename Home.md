@@ -1,14 +1,13 @@
-### [Click here for a walkthrough](wiki/Walkthrough)
+## General Info
+- [Click here for a walkthrough](wiki/Walkthrough)
+- [Weapons](wiki/Weapons)
+- [Release notes](wiki/Release-Notes)
 
-### [Weapons](wiki/Weapons)
-
-### [Release notes](wiki/Release-Notes)
-
-## Resources
-**CMake**
-[How to use cmake](http://rachid.koucha.free.fr/tech_corner/cmake_manual.html)
-
-[Release notes style](wiki/Release-Notes-Style)
+## Developers
+- [Developer Getting Started: Visual Studio](wiki/Developer-Getting-Started:-Visual-Studio)
+- CMake
+    [How to use cmake](http://rachid.koucha.free.fr/tech_corner/cmake_manual.html)
+- [Release notes style](wiki/Release-Notes-Style)
 
 ## Other Pages
-[Issue Priority Categories](wiki/Issue-Priority-Categories)
+- [Issue Priority Categories](wiki/Issue-Priority-Categories)
