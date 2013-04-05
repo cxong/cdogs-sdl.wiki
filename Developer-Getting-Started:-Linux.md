@@ -1,0 +1,28 @@
+## Prerequisites
+- git
+- cmake
+- libsdl1.2-dev
+- libsdl-mixer1.2-dev
+
+## Clone repo
+#### Repo URL: https://github.com/cxong/cdogs-sdl.git
+1. Clone the repo to a location (e.g. `~/cdogs-sdl`) using `git clone https://github.com/cxong/cdogs-sdl.git cdogs-sdl`
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_git_clone_linux.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/git_clone_linux.png)
+
+1. You should now see the repo contents in `~/cdogs-sdl`
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_clone_contents_linux.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/clone_contents_linux.png)
+
+1. Run a submodule init and submodule update to get the submodules as well (just tinydir), using `git submodule init; git submodule update`
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_submodule_update_linux.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/submodule_update_linux.png)
+
+## Run CMake and build
+1. The CMake and build commands are conveniently packaged into the `make.sh` shell script, so just run it
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_make.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/make.png)
+
+1. Run `cdogs-sdl`. You are ready to go!
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/tn_debug.png)](https://raw.github.com/cxong/cdogs-sdl/master/doc/images/getting_started/debug.png)
