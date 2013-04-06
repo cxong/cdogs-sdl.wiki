@@ -6,77 +6,77 @@
 ! Speed
 ! Cost
 |-
-|[[https://raw.github.com/cxong/cdogs-sdl/master/doc/images/knife.gif]]
+|[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/knife.gif]]
 |Knife
 |?
 |Touch
 |?
 |0
 |-
-|[[https://raw.github.com/cxong/cdogs-sdl/master/doc/images/machinegun.gif]]
+|[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/machinegun.gif]]
 |Machine gun
 |10
 |60
 |768
 |?
 |-
-|[[https://raw.github.com/cxong/cdogs-sdl/master/doc/images/powergun.gif]]
+|[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/powergun.gif]]
 |Power gun
 |20
 |90
 |1024
 |?
 |-
-|[[https://raw.github.com/cxong/cdogs-sdl/master/doc/images/flamer.gif]]
+|[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/flamer.gif]]
 |Flamer
 |12
 |30
 |384
 |?
 |-
-|[[https://raw.github.com/cxong/cdogs-sdl/master/doc/images/snipergun.gif]]
+|[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/snipergun.gif]]
 |Sniper gun
 |50
 |30
 |1024
 |?
 |-
-|[[https://raw.github.com/cxong/cdogs-sdl/master/doc/images/shotgun.gif]]
+|[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/shotgun.gif]]
 |Shotgun
 |15 (x5)
 |50
 |640
 |?
 |-
-|[[https://raw.github.com/cxong/cdogs-sdl/master/doc/images/grenades.gif]]
+|[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/grenades.gif]]
 |Grenades
 |Explosion
 |Grenade
 |Grenade (384)
 |?
 |-
-|[[https://raw.github.com/cxong/cdogs-sdl/master/doc/images/shrapnelbombs.gif]]
+|[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/shrapnelbombs.gif]]
 |Shrapnel bomb
 |Shrapnel
 |Shrapnel
 |Grenade (384)
 |?
 |-
-|[[https://raw.github.com/cxong/cdogs-sdl/master/doc/images/molotovs.gif]]
+|[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/molotovs.gif]]
 |Molotovs
 |Fire
 |Molotovs
 |Grenade (384)
 |?
 |-
-|[[https://raw.github.com/cxong/cdogs-sdl/master/doc/images/dynamite.gif]]
+|[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/dynamite.gif]]
 |Dynamite
 |Explosion
 |0
 |0
 |?
 |-
-|[[https://raw.github.com/cxong/cdogs-sdl/master/doc/images/proxmine.gif]]
+|[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/proxmine.gif]]
 |Prox mine
 |Explosion
 |0
