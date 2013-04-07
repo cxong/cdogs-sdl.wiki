@@ -20,7 +20,7 @@
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_clone_contents.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/clone_contents.png)
 
-1. Right click in `C:\cdogs-sdl` and select "TortoiseGit > Submodule Update" to get the submodules as well (just tinydir).
+1. Right click in `C:\cdogs-sdl` and select "TortoiseGit > Submodule Update" to get the submodules as well (just [tinydir](https://github.com/cxong/tinydir)).
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_submodule_update.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/submodule_update.png)
 
