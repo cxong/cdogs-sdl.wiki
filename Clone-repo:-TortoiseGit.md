@@ -1,4 +1,4 @@
-_Note: these instructions are not recommended; please use Git for Windows instead_
+_Note: these instructions are not recommended; please use GitHub for Windows instead_
 #### Repo URL: https://github.com/cxong/cdogs-sdl.git
 1. Right-click where you want to clone the repo (e.g. `C:\`), select "Git Clone..."
 
