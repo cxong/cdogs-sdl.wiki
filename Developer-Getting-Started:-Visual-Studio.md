@@ -1,28 +1,25 @@
 ## Prerequisites
-- Git client ([TortoiseGit](http://code.google.com/p/tortoisegit/))
+- Git client ([GitHub for Windows](http://windows.github.com/))
 - [CMake](http://www.cmake.org/)
 - [Visual Studio](https://www.microsoft.com/visualstudio/eng/)
 - [SDL 1.2 development libraries](http://www.libsdl.org/release/SDL-devel-1.2.15-VC.zip)
 - [SDL_mixer 1.2 development libraries](http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-devel-1.2.12-VC.zip)
 
-## Clone repo
+## Clone repo: GitHub for Windows
+_[Instructions for TortoiseGit](wiki/Clone-repo:-TortoiseGit) are also available; these are not recommended_
 #### Repo URL: https://github.com/cxong/cdogs-sdl.git
-1. Right-click where you want to clone the repo (e.g. `C:\`), select "Git Clone..."
+1. Optional: for the purposes of this walkthrough, the clone location is `C:\cdogs-sdl`. To make GitHub for Windows automatically clone to this location, set the default storage directory to `C:\`.
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_git_clone.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/git_clone.png)
-1. In clone dialog, enter the repo URL
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_gh_windows_options.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/gh_windows_options.png)
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_gh_storage_directory.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/gh_storage_directory.png)
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_clone_dialog.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/clone_dialog.png)
-1. Cloning...
+1. Click the "Clone in Windows" button in the repo website.
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_clone_progress.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/clone_progress.png)
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_gh_clone_in_windows.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/gh_clone_in_windows.png)
+
 1. You should now see the repo contents in `C:\cdogs-sdl`
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_clone_contents.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/clone_contents.png)
-
-1. Right click in `C:\cdogs-sdl` and select "TortoiseGit > Submodule Update" to get the submodules as well (just [tinydir](https://github.com/cxong/tinydir)).
-
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_submodule_update.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/submodule_update.png)
 
 ## Install SDL/SDL_mixer development libraries
 There are many instructions for installing SDL for visual studio, but unfortunately CMake's Windows SDL support is quite poor, so these instructions are designed to support CMake as well.
