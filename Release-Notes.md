@@ -1,4 +1,4 @@
-## C-Dogs SDL "next version"
+## C-Dogs SDL 0.4.2
 
 * Remove support for OSX
 * Remove support for non-SDL_mixer sound
