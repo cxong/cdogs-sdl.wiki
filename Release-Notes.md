@@ -1,3 +1,6 @@
+## C-Dogs SDL 0.4.2.1
+Bug fix release for Windows XP support
+
 ## C-Dogs SDL 0.4.2
 
 * Remove support for OSX
