@@ -4,6 +4,7 @@
 - [Release notes](wiki/Release-Notes)
 
 ## Developers
+- [Developer Getting Started: MinGW](wiki/Developer Getting Started: MinGW)
 - [Developer Getting Started: Visual Studio](wiki/Developer-Getting-Started:-Visual-Studio)
 - [Developer Getting Started: Linux](wiki/Developer-Getting-Started:-Linux)
 - CMake
