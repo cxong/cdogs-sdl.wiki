@@ -1,4 +1,4 @@
-_Warning: using these instructions will not create a binary that is compatible with Windows XP! For releases, please follow the [MinGW](wiki/Developer Getting Started: MinGW) instructions._
+_Warning: using these instructions will not create a binary that is compatible with Windows XP! For releases, please follow the [MinGW](Developer Getting Started: MinGW) instructions._
 
 ## Prerequisites
 - Git client ([GitHub for Windows](http://windows.github.com/))
