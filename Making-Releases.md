@@ -1,0 +1,10 @@
+1. Update version variables in CMakeLists.txt
+1. Make PACKAGE builds for Windows and Linux (_TODO: create packaging directions and link here_)
+1. Test under platforms: Windows XP, Windows Vista/7/8, Linux
+1. Upload to https://sourceforge.net/projects/c-dogs-sdl/files/
+1. Upload the new README.md as well
+1. Set the new files as default downloads for their platforms (click the `(i)` icons)
+1. Update https://github.com/cxong/cdogs-sdl/wiki/Release-Notes
+1. Make new blog post at https://sourceforge.net/p/c-dogs-sdl/blog/?source=navbar
+1. Update links in github pages https://github.com/cxong/cdogs-sdl/tree/gh-pages
+1. Spread the word!
