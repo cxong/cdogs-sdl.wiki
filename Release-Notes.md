@@ -1,5 +1,7 @@
 ## C-Dogs SDL 0.4.2.1
-Bug fix release for Windows XP support
+Bug fix release for Windows XP support (#78)
+
+* Fix missing start menu shortcut (#79)
 
 ## C-Dogs SDL 0.4.2
 
