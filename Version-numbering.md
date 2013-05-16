@@ -1,6 +1,6 @@
 C-Dogs SDL uses four numbers separated by periods, with trailing zeros omitted. Conform to [Semantic Versioning](http://semver.org/) where possible.
 
-<zero>.<major>.<minor>.<patch>
+`<zero>.<major>.<minor>.<patch>`
 
 ### Zero
 Not sure when this will ever change to 1. An alternative is to drop the zero and shift all numbers up.
