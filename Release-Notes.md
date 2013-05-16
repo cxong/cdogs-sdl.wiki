@@ -1,3 +1,8 @@
+## C-Dogs SDL 0.4.3
+Add "quick play" mode
+
+* Change menu background to use random color and map (#63)
+
 ## C-Dogs SDL 0.4.2.1
 Bug fix release for Windows XP support (#78)
 
