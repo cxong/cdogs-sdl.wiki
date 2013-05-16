@@ -27,3 +27,4 @@ There's a lot of gray area in what constitutes a major/minor/patch, plus other i
 - For ports, if there are zero changes to the existing packages, no new version is necessary. In practice this is very rare; ports usually entail at least trivial changes to common code, so the patch number should be incremented.
 - The significance of features should be judged from the perspective of users, not developers.
 - What about major, backwards-incompatible changes to non-gameplay features? E.g. breaking the config, breaking file formats, completely new menu system. Technically these warrant a major version increment, but these changes should be avoided, and made backwards-compatible where possible. Try to avoid unless absolutely necessary.
+- Only increment one number per release. E.g. do not go from 0.5 to 0.6.1.
