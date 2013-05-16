@@ -11,6 +11,7 @@
     [How to use cmake](http://rachid.koucha.free.fr/tech_corner/cmake_manual.html)
 - [Release notes style](wiki/Release-Notes-Style)
 - [Commit messages](wiki/Commit-Messages)
+- [Version numbering](wiki/Version-numbering)
 - [Making Releases](wiki/Making-Releases)
 
 ## Other Pages
