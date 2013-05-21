@@ -1,6 +1,8 @@
 ## C-Dogs SDL 0.4.3
-Add "quick play" mode
+Add "quick play" mode, plus other fixes
 
+* Fix delay after opening map bug (#11)
+* Improve game smoothness (#84)
 * Change menu background to use random color and map (#63)
 
 ## C-Dogs SDL 0.4.2.1
