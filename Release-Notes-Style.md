@@ -14,6 +14,7 @@ Of the following types, grouped by type, and in this order, and in the following
     * Add/remove support ("Add/Remove support for <platform>")
     * Add/remove feature ("Add/Remove <feature>")
     * Fix (publicly visible) bug ("Fix <bug>")
+    * Improve feature ("Improve <feature> <and how it is improved>")
     * Change feature ("Change <feature changes>")
 
 Changes of the same type should be ordered relative to their impact on users.
@@ -26,6 +27,7 @@ Example
     * Add support for Windows 8 (#123)
     * Fix dropping signals when walking backwards (#42)
     * Fix typo in help file (#1)
+    * Improve responsiveness of menus
     * Change background color to blue
 
 What (not) to include?
