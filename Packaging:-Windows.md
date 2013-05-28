@@ -9,7 +9,7 @@
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_mingw_compile.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/mingw_compile.png)
 
 ## Package installer
-1. Follow the [Run CMake section of the Visual Studio developer setup](wiki/Developer-Getting-Started:-Visual-Studio) to create Visual Studio projects. Beware the difference in CMake output directories.
+1. Follow the [Run CMake section of the Visual Studio developer setup](wiki/Developer Getting Started: Visual Studio#run-cmake) to create Visual Studio projects. Beware the difference in CMake output directories.
 
 1. Open the Visual Studio solution and build the `PACKAGE` project, using the Release configuration.
 
