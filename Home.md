@@ -8,6 +8,8 @@
 - [Developer Getting Started: MinGW](wiki/Developer Getting Started: MinGW)
 - [Developer Getting Started: Visual Studio](wiki/Developer-Getting-Started:-Visual-Studio)
 - [Developer Getting Started: Linux](wiki/Developer-Getting-Started:-Linux)
+- [Packaging: Windows](wiki/Packaging: Windows)
+- [Packaging: Linux](wiki/Packaging: Linux)
 - CMake
     [How to use cmake](http://rachid.koucha.free.fr/tech_corner/cmake_manual.html)
 - [Release notes style](wiki/Release-Notes-Style)
