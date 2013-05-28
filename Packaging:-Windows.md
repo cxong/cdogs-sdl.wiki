@@ -1,10 +1,10 @@
 ## Prerequisites
-- [Visual Studio developer setup](wiki/Developer-Getting-Started:-Visual-Studio)
-- [MinGW developer setup](wiki/Developer%20Getting%20Started:%20MinGW)
+- [Visual Studio developer setup](wiki/Developer Getting Started: Visual Studio)
+- [MinGW developer setup](wiki/Developer Getting Started: MinGW)
 - [NSIS](http://nsis.sourceforge.net/Download)
 
 ## Build cdogs-sdl executable
-1. Follow the [MinGW developer setup](wiki/Developer%20Getting%20Started:%20MinGW) instructions to build `cdogs-sdl.exe`.
+1. Follow the [MinGW developer setup](wiki/Developer Getting Started: MinGW) instructions to build `cdogs-sdl.exe`.
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_mingw_compile.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/mingw_compile.png)
 
