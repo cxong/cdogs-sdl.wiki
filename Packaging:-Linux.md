@@ -1,5 +1,5 @@
 ## Build TGZ
-1. Follow the [Linux developer setup](wiki/Developer-Getting-Started:-Linux) instructions.
+1. Follow the [Linux developer setup](wiki/Developer Getting Started: Linux) instructions.
 
 1. Under `/src`, run `sudo make package`.
 
