@@ -7,5 +7,6 @@
 1. Update https://github.com/cxong/cdogs-sdl/wiki/Release-Notes
 1. Make new blog post at https://sourceforge.net/p/c-dogs-sdl/blog/?source=navbar
 1. Update links in github pages https://github.com/cxong/cdogs-sdl/tree/gh-pages
+1. Make and include any screenshots showing new features
 1. Make release announcement at https://freecode.com/projects/cdogs-sdl
 1. Spread the word!
