@@ -2,6 +2,7 @@
 - [Click here for a walkthrough](wiki/Walkthrough)
 - [Weapons](wiki/Weapons)
 - [Release notes](wiki/Release-Notes)
+- [Development Plan](wiki/Development-Plan)
 
 ## Developers
 - [Developer Getting Started: MinGW](wiki/Developer Getting Started: MinGW)
