@@ -1,3 +1,9 @@
+## C-Dogs SDL 0.4.3.1
+Bug fix release to fix serious memory bug in 0.4.3.1
+
+* Fix sound panning issues (#67)
+* Improve sound plays until end when quitting (#73)
+
 ## C-Dogs SDL 0.4.3
 Add "quick play" mode, plus other fixes and enhancements
 
