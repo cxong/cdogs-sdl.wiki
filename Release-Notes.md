@@ -1,3 +1,13 @@
+## C-Dogs SDL 0.4.4
+A few sound features, and other enhancements
+
+* Add reload sounds (#15)
+* Fix repeating joystick input (#97)
+* Fix sound panning (#67)
+* Change music config to allow disabling all music (#102)
+* Change menu shutdown to wait for last sound to play (#73)
+* Change config format to JSON (#9)
+
 ## C-Dogs SDL 0.4.3.1
 Bug fix release to fix serious memory bug in 0.4.3
 
