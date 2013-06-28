@@ -2,9 +2,13 @@
 A few sound features, and other enhancements
 
 * Add reload sounds (#15)
+* Add hit sounds (#41)
+* Add footstep and sliding sounds (#40, #106)
 * Fix repeating joystick input (#97)
 * Fix sound panning (#67)
+* Improve Windows installation to detect and upgrade old installations (#96)
 * Change music config to allow disabling all music (#102)
+* Change menu music to one that obeys volume settings (#105)
 * Change menu shutdown to wait for last sound to play (#73)
 * Change config format to JSON (#9)
 
