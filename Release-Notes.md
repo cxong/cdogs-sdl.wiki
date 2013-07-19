@@ -1,3 +1,19 @@
+## C-Dogs SDL 0.4.5
+Port to Android, and a load of enhancements
+
+* Add Android port (https://play.google.com/store/apps/details?id=com.knepe.cdogs)
+* Add auto-detection of screen resolutions (#66)
+* Add autosave and continue campaign (#107, #50)
+* Fix crash when using automap (#112)
+* Fix crash when attempting to set resolution too high (#116)
+* Fix hidden objectives in map view (#111)
+* Fix knife sounds when no damage (#119)
+* Fix random seed being changed unless config menu used (#118)
+* Improve screen resolution change to not require restart (#98)
+* Improve joystick functionality (#99)
+* Improve HUD with health bar display (#26)
+* Change command line arguments to use getopt style (#2)
+
 ## C-Dogs SDL 0.4.4
 A few sound features, and other enhancements
 
