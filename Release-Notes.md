@@ -8,6 +8,7 @@ Port to Android, and a load of enhancements
 * Fix crash when attempting to set resolution too high (#116)
 * Fix hidden objectives in map view (#111)
 * Fix knife sounds when no damage (#119)
+* Fix sound panning when two players (#126)
 * Fix random seed being changed unless config menu used (#118)
 * Improve screen resolution change to not require restart (#98)
 * Improve joystick functionality (#99)
