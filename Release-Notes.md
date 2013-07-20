@@ -14,6 +14,7 @@ Port to Android, and a load of enhancements
 * Improve joystick functionality (#99)
 * Improve HUD with health bar display (#26)
 * Change command line arguments to use getopt style (#2)
+* Change position of clock in HUD to not overlap objectives (#127)
 
 ## C-Dogs SDL 0.4.4
 A few sound features, and other enhancements
