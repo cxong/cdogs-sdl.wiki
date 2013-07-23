@@ -14,7 +14,7 @@
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_clone_contents_linux.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/clone_contents_linux.png)
 
-1. Run a submodule init and submodule update to get the submodules as well (just [tinydir](https://github.com/cxong/tinydir)), using `git submodule init; git submodule update`
+1. C-Dogs SDL includes several submodules, some recursively, so use the following git commands: `git submodule init; git submodule update --init --recursive; git submodule update --recursive`
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_submodule_update_linux.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/submodule_update_linux.png)
 
