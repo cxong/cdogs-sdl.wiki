@@ -5,7 +5,6 @@
 1. Upload to https://sourceforge.net/projects/c-dogs-sdl/files/
 1. Upload the new README.md as well
 1. Set the new files as default downloads for their platforms (click the `(i)` icons)
-1. Update https://github.com/cxong/cdogs-sdl/wiki/Release-Notes
 1. Make new blog post at http://cxong.github.io/cdogs-sdl/
 1. Update links in github pages https://github.com/cxong/cdogs-sdl/tree/gh-pages
 1. Make and include any screenshots showing new features
