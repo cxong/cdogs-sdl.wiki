@@ -1,3 +1,5 @@
+_This information is outdated; please check the [releases](https://github.com/cxong/cdogs-sdl/releases) for release notes_
+
 ## C-Dogs SDL 0.4.5
 Port to Android, and a load of enhancements
 
