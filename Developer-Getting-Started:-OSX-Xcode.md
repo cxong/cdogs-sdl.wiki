@@ -29,9 +29,9 @@
 
 ## Xcode
 1. Open `/Users/username/cdogs-sdl/cdogs-sdl.xcodeproj`
-1. Set the `cdogs-sdl` project as the active scheme
+1. Set the `cdogs-sdl` 32-bit project as the active scheme
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_xcode_active_scheme.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/xcode_active_scheme.png)
-1. Press F5 to compile and run. You are ready to go!
+1. Click the Run button to compile and run. You are ready to go!
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_vs_debug.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/vs_debug.png)
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_xcode_debug.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/xcode_debug.png)
