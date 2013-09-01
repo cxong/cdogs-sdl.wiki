@@ -41,14 +41,14 @@ These instructions install SDL libraries into MinGW, but unfortunately CMake's W
 ## Run CMake
 _CMake MinGW support is buggy; make sure to follow these instructions carefully!_
 
-1. Run CMake in Windows: for "Where is the source code:" input `C:\cdogs-sdl\src`, and for "Where to build the binaries:" input `C:\cdogs-sdl\src`
+1. Run CMake in Windows: for "Where is the source code:" and "Where to build the binaries:" input `C:\cdogs-sdl`
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_dialog_mingw.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_dialog_mingw.png)
-1. Click "Configure", choosing `MinGW Makefiles`; click Finish. At this point you'll see errors; ignore these errors!
+1. Click "Configure", choosing `MinGW Makefiles`; click Finish.
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_generator_mingw.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_generator_mingw.png)
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_configure_mingw.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_configure_mingw.png)
-1. Open MinGW shell and navigate to `/c/cdogs-sdl`. Run `sh make.sh` and C-Dogs SDL should configure and build.
+1. Open MinGW shell and navigate to `/c/cdogs-sdl`. Run `./make.sh` and C-Dogs SDL should configure and build.
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_make_mingw.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/make_mingw.png)
 1. If the last step didn't work (perhaps the wrong order was followed), open CMake Windows and select `File > Delete Cache`, and start this section over.
