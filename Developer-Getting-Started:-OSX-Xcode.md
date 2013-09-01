@@ -16,16 +16,16 @@
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_clone_contents_osx.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/clone_contents_osx.png)
 
 ## Run CMake
-1. Run CMake: for "Where is the source code:" input `C:\cdogs-sdl\src`, and for "Where to build the binaries:" input `C:\cdogs-sdl`
+1. Run CMake: for "Where is the source code:" and "Where to build the binaries:", input `/Users/username/cdogs-sdl`
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_dialog.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_dialog.png)
-1. Click "Configure", choosing the right Visual Studio version (e.g. VS2012 is VS11); click Finish
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_dialog_osx.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_dialog_osx.png)
+1. Click "Configure", using Xcode as the generator; click Done
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_generator.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_generator.png)
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_configure.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_configure.png)
-1. Click "Generate"; you should now see Visual Studio projects in `C:\cdogs-sdl`.
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_generator_xcode.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_generator_xcode.png)
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_configure_osx.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_configure_osx.png)
+1. Click "Generate"; you should now see an Xcode project in `/Users/username/cdogs-sdl`.
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_generate.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_generate.png)
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_generate_osx.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_generate_osx.png)
 
 ## Visual Studio
 1. Open `C:\cdogs-sdl\cdogs-sdl.sln`
