@@ -27,11 +27,11 @@
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_generate_osx.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_generate_osx.png)
 
-## Visual Studio
-1. Open `C:\cdogs-sdl\cdogs-sdl.sln`
-1. Set the `cdogs-sdl` project as the startup project
+## Xcode
+1. Open `/Users/username/cdogs-sdl/cdogs-sdl.xcodeproj`
+1. Set the `cdogs-sdl` project as the active scheme
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_vs_startup_project.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/vs_startup_project.png)
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_xcode_active_scheme.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/xcode_active_scheme.png)
 1. Press F5 to compile and run. You are ready to go!
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_vs_debug.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/vs_debug.png)
