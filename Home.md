@@ -8,6 +8,7 @@
 - [Developer Getting Started: MinGW](wiki/Developer Getting Started: MinGW)
 - [Developer Getting Started: Visual Studio](wiki/Developer-Getting-Started:-Visual-Studio)
 - [Developer Getting Started: Linux](wiki/Developer-Getting-Started:-Linux)
+- [Developer Getting Started: OSX Xcode](wiki/Developer-Getting-Started:-OSX-Xcode)
 - [Packaging: Windows](wiki/Packaging: Windows)
 - [Packaging: Linux](wiki/Packaging: Linux)
 - CMake
