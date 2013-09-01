@@ -1,9 +1,9 @@
 ## Prerequisites
-- Git client ([GitHub for Windows](http://windows.github.com/))
+- Git client ([GitHub for Mac](http://mac.github.com/))
 - [CMake](http://www.cmake.org/)
-- [Visual Studio](https://www.microsoft.com/visualstudio/eng/)
-- [SDL 1.2 development libraries](http://www.libsdl.org/release/SDL-devel-1.2.15-VC.zip)
-- [SDL_mixer 1.2 development libraries](http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-devel-1.2.12-VC.zip)
+- [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
+- [SDL 1.2 libraries](http://www.libsdl.org/release/SDL-1.2.15.dmg)
+- [SDL_mixer 1.2 libraries](http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-1.2.12.dmg)
 
 ## Clone repo: GitHub for Windows
 _[Instructions for TortoiseGit](wiki/Clone-repo:-TortoiseGit) are also available; these are not recommended_
