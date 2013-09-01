@@ -5,21 +5,15 @@
 - [SDL 1.2 libraries](http://www.libsdl.org/release/SDL-1.2.15.dmg)
 - [SDL_mixer 1.2 libraries](http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-1.2.12.dmg)
 
-## Clone repo: GitHub for Windows
-_[Instructions for TortoiseGit](wiki/Clone-repo:-TortoiseGit) are also available; these are not recommended_
+## Clone repo: GitHub for Mac
 #### Repo URL: https://github.com/cxong/cdogs-sdl.git
-1. Optional: for the purposes of this walkthrough, the clone location is `C:\cdogs-sdl`. To make GitHub for Windows automatically clone to this location, set the default storage directory to `C:\`.
+1. Click the "Clone in Desktop" button in the repo website.
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_gh_windows_options.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/gh_windows_options.png)
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_gh_storage_directory.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/gh_storage_directory.png)
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_gh_clone_in_desktop.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/gh_clone_in_desktop.png)
 
-1. Click the "Clone in Windows" button in the repo website.
+1. You should now see the repo contents in `/Users/username/cdogs-sdl`
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_gh_clone_in_windows.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/gh_clone_in_windows.png)
-
-1. You should now see the repo contents in `C:\cdogs-sdl`
-
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_clone_contents.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/clone_contents.png)
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_clone_contents_osx.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/clone_contents_osx.png)
 
 ## Install SDL/SDL_mixer development libraries
 There are many instructions for installing SDL for visual studio, but unfortunately CMake's Windows SDL support is quite poor, so these instructions are designed to support CMake as well.
