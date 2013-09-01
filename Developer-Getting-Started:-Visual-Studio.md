@@ -36,7 +36,7 @@ There are many instructions for installing SDL for visual studio, but unfortunat
 1. In `C:\dev\lib`, there are `x86` and `x64` versions of the same libraries. Copy the `.lib` files in `x86` to the `lib` folder.
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_x86_lib_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_x86_lib_copy.png)
-1. Copy the `.dll` files to the `C:\cdogs-sdl` folder
+1. Copy the `.dll` files to the `C:\cdogs-sdl\src` folder
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_dll_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_dll_copy.png)
 1. Create an environment variable `SDLDIR` that points to `C:\dev`
