@@ -44,7 +44,7 @@ There are many instructions for installing SDL for visual studio, but unfortunat
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_envvar.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_envvar.png)
 
 ## Run CMake
-1. Run CMake: for "Where is the source code:" input `C:\cdogs-sdl\src`, and for "Where to build the binaries:" input `C:\cdogs-sdl`
+1. Run CMake: for "Where is the source code:" and "Where to build the binaries:" input `C:\cdogs-sdl`
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_dialog.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_dialog.png)
 1. Click "Configure", choosing the right Visual Studio version (e.g. VS2012 is VS11); click Finish
