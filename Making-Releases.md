@@ -1,6 +1,6 @@
 1. Update version variables in CMakeLists.txt
-1. Make PACKAGE builds for Windows and Linux - make sure to use Release builds (follow packaging instructions for [Windows](wiki/Packaging: Windows) and [Linux](wiki/Packaging: Linux))
-1. Test under platforms: Windows XP, Windows Vista/7/8, Linux
+1. Make PACKAGE builds for supported platforms (Windows, Linux, OSX, Haiku) - make sure to use Release builds
+1. Test under platforms: Windows XP, Windows Vista/7/8, Linux, OSX, Haiku
 1. [Make a GitHub release](https://github.com/cxong/cdogs-sdl/releases) ([instructions](https://github.com/blog/1547-release-your-software))
 1. Upload to https://sourceforge.net/projects/c-dogs-sdl/files/
 1. Upload the new README.md as well
