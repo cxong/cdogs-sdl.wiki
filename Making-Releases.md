@@ -9,4 +9,5 @@
 1. Update links in github pages https://github.com/cxong/cdogs-sdl/tree/gh-pages
 1. Make and include any screenshots showing new features
 1. Make release announcement at https://freecode.com/projects/cdogs-sdl
+1. Make release announcement at https://groups.google.com/forum/#!forum/c-dogs-sdl
 1. Spread the word!
