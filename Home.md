@@ -25,6 +25,7 @@
 - [Commit messages](wiki/Commit-Messages)
 - [Version numbering](wiki/Version-numbering)
 - [Making Releases](wiki/Making-Releases)
+- [Pages mentioning C Dogs](wiki/Pages-mentioning-C-Dogs)
 
 ## Other Pages
 - [Issue Priority Categories](wiki/Issue-Priority-Categories)
