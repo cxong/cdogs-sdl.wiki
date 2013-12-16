@@ -6,7 +6,7 @@
 
 ## Clone repo
 #### Repo URL: https://github.com/cxong/cdogs-sdl.git
-1. Clone the repo to a location (e.g. `~/cdogs-sdl`) using `git clone https://github.com/cxong/cdogs-sdl.git cdogs-sdl`
+1. Clone the repo to a location (e.g. `~/cdogs-sdl`) using `git clone --recursive https://github.com/cxong/cdogs-sdl.git cdogs-sdl`
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_git_clone_linux.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/git_clone_linux.png)
 
