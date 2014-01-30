@@ -1,3 +1,5 @@
+**Please note: Haiku is no longer supported; these instructions may or may not work, please proceed at your own caution.**
+
 - Install the following using `installoptionalpackages`: `CMake`, `Git`, `SDLLibs`
 - `git clone https://github.com/cxong/cdogs-sdl.git cdogs-sdl`
 - `cd cdogs-sdl`
