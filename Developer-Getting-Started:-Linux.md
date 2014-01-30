@@ -1,8 +1,7 @@
 ## Prerequisites
 - git
 - cmake
-- libsdl1.2-dev
-- libsdl-mixer1.2-dev
+- libsdl1.2-dev, libsdl-mixer1.2-dev, libsdl-image1.2-dev
 
 ## Clone repo
 #### Repo URL: https://github.com/cxong/cdogs-sdl.git
