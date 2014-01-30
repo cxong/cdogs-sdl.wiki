@@ -28,7 +28,7 @@
 
 ## Xcode
 1. Open `/Users/username/cdogs-sdl/cdogs-sdl.xcodeproj`
-1. Set the `cdogs-sdl` 32-bit project as the active scheme
+1. Set the `cdogs-sdl` project as the active scheme (32-bit or 64-bit as desired)
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_xcode_active_scheme.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/xcode_active_scheme.png)
 1. Edit the `cdogs-sdl` scheme (Product > Scheme > Edit Scheme), and set the Working Directory to `/Users/username/cdogs-sdl/src`
