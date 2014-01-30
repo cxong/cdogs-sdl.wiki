@@ -4,8 +4,7 @@ _Warning: using these instructions will not create a binary that is compatible w
 - Git client ([GitHub for Windows](http://windows.github.com/))
 - [CMake](http://www.cmake.org/)
 - [Visual Studio](https://www.microsoft.com/visualstudio/eng/)
-- [SDL 1.2 development libraries](http://www.libsdl.org/release/SDL-devel-1.2.15-VC.zip)
-- [SDL_mixer 1.2 development libraries](http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-devel-1.2.12-VC.zip)
+- SDL development libraries: [SDL 1.2](http://www.libsdl.org/release/SDL-devel-1.2.15-VC.zip), [SDL_mixer 1.2](http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-devel-1.2.12-VC.zip), [SDL_image 1.2](http://www.libsdl.org/projects/SDL_image/release/SDL_image-devel-1.2.12-VC.zip)
 
 ## Clone repo: GitHub for Windows
 _[Instructions for TortoiseGit](wiki/Clone-repo:-TortoiseGit) are also available; these are not recommended_
@@ -30,7 +29,7 @@ There are many instructions for installing SDL for visual studio, but unfortunat
 1. Copy the contents of the SDL_1.2.XX subfolder to `C:\dev` (so you should have the folders `C:\dev\include`, `C:\dev\lib` etc.)
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_copy.png)
-1. Do the same for SDL_mixer, combining the contents of the include and lib folders. However, you should also copy the contents of those folders to `C:\dev` for CMake's benefit (just `SDL_mixer.h` and `SDL_mixer.lib`).
+1. Do the same for SDL_mixer and SDL_image, combining the contents of the include and lib folders. However, you should also copy the contents of those folders to `C:\dev` for CMake's benefit (just `SDL_mixer.h` and `SDL_mixer.lib` for SDL_mixer).
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_mixer_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_mixer_copy.png)
 1. In `C:\dev\lib`, there are `x86` and `x64` versions of the same libraries. Copy the `.lib` files in `x86` to the `lib` folder.
