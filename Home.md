@@ -1,7 +1,6 @@
 ## General Info
 - [Click here for a walkthrough](./Walkthrough)
 - [Weapons](./Weapons)
-- [Release notes](./Release-Notes)
 - [Development Plan](./Development-Plan)
 
 ## Developers
@@ -31,3 +30,4 @@
 
 ## Deprecated
 - [Developer Getting Started: Haiku](./Developer-Getting-Started:-Haiku)
+- [Release notes](./Release-Notes)
