@@ -36,3 +36,12 @@ Note that pillars are also affected by the _edge rooms_ and _room overlap_ param
 
 **Pillars**: number of pillars.
 **PillarMin, PillarMax**: size of pillars, per side. Large pillars don't act like pillars at all; instead they are large obstructions that create paths around them.
+
+### Walls
+Walls are single-width, sometimes branching, and placed at empty spaces in the map that aren't already occupied by squares, rooms or pillars. They are great at creating windy paths, and together with the line-of-sight system in C-Dogs, creates tense close-range encounters.
+
+**Walls**: number of walls to place. Since walls are placed last, the actual number of walls placed may be much smaller than this.
+**Len**: length of walls. The map generator does not try very hard when placing walls, so walls may be much shorter than this unless there's plenty of empty space.
+
+### Misc
+**CorridorWidth**: all map features (rooms, walls etc.) are placed with empty space around them. The size of this is controlled by CorridorWidth. That is, if CorridorWidth is 2, then rooms will be surrounded by at least a two-tile-deep perimeter of empty space. This is effective at making passages more spacious, and reduces tension.
