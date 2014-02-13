@@ -3,6 +3,9 @@
 - [Weapons](./Weapons)
 - [Development Plan](./Development-Plan)
 
+## More Info
+- [Classic Maps](./Classic Maps)
+
 ## Developers
 
 ### Getting Started
