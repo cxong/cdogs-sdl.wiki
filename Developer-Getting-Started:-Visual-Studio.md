@@ -4,7 +4,7 @@ _Warning: using these instructions will not create a binary that is compatible w
 - Git client ([GitHub for Windows](http://windows.github.com/))
 - [CMake](http://www.cmake.org/)
 - [Visual Studio](https://www.microsoft.com/visualstudio/eng/)
-- SDL development libraries: [SDL 1.2](http://www.libsdl.org/release/SDL-devel-1.2.15-VC.zip), [SDL_mixer 1.2](http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-devel-1.2.12-VC.zip), [SDL_image 1.2](http://www.libsdl.org/projects/SDL_image/release/SDL_image-devel-1.2.12-VC.zip)
+- SDL development libraries: [SDL 1.2](http://www.libsdl.org/release/SDL-devel-1.2.15-VC.zip), [SDL_mixer 1.2](http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-devel-1.2.12-VC.zip), [SDL_image 1.2](http://www.libsdl.org/projects/SDL_image/release/SDL_image-devel-1.2.12-VC.zip), [SDL_net 1.2](http://www.libsdl.org/projects/SDL_net/release/SDL_net-devel-1.2.8-VC.zip)
 
 ## Clone repo: GitHub for Windows
 _[Instructions for TortoiseGit](wiki/Clone-repo:-TortoiseGit) are also available; these are not recommended_
