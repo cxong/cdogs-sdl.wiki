@@ -13,6 +13,7 @@
 - https://en.wikipedia.org/wiki/C-Dogs
 - http://www.lgdb.org/game/c_dogs
 - http://forum.freegamedev.net/viewtopic.php?f=22&t=4654
+- http://osgameclones.com/
 
 ## Downloads
 
