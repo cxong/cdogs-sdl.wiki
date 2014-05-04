@@ -22,14 +22,13 @@ _[Instructions for TortoiseGit](wiki/Clone-repo:-TortoiseGit) are also available
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_clone_contents.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/clone_contents.png)
 
-## Install SDL/SDL_mixer development libraries
-There are many instructions for installing SDL for visual studio, but unfortunately CMake's Windows SDL support is quite poor, so these instructions are designed to support CMake as well.
+## Install SDL development libraries
 
 1. Choose a location for the SDL libraries (e.g. `C:\dev`).
 1. Copy the contents of the SDL_1.2.XX subfolder to `C:\dev` (so you should have the folders `C:\dev\include`, `C:\dev\lib` etc.)
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_copy.png)
-1. Do the same for SDL_mixer and SDL_image, combining the contents of the include and lib folders. However, you should also copy the contents of those folders to `C:\dev` for CMake's benefit (just `SDL_mixer.h` and `SDL_mixer.lib` for SDL_mixer).
+1. Do the same for the other SDL libraries (e.g. SDL_mixer), combining the contents of the include and lib folders.
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_mixer_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_mixer_copy.png)
 1. In `C:\dev\lib`, there are `x86` and `x64` versions of the same libraries. Copy the `.lib` files in `x86` to the `lib` folder.
