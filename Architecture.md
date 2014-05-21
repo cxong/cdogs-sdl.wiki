@@ -5,13 +5,21 @@ The `main()` function resides in `cdogs.c` at the bottom; this is where major co
 
 ## What makes up the game
 **Menus/Game Screens**: The game begins in a series of menus or game screens. Most of the menus are split between `menu.c/h` and `mainmenu.c/h`, where the former is mostly generic, and the latter creates the main menu system.
+
 **Config**: Inside the options menus, the user can change the game's config, which is stored in a global structure in `config.c/h`. Many of the game's components refer to this global structure, as a way of realising config changes.
+
 **Campaign**: When a game mode/campaign is selected, the game loads a campaign file from the `/missions` game directory into a campaign object, which is simply a collection of _Missions_ with some metadata such as the title of the campaign. Most of this is found in `campaign.c/h`. Campaign also stores the big collection of characters used in its missions.
+
 **Mission**: There are currently two types of missions: _classic_ and _static_. Classic maps come from C-Dogs, and are the procedurally-generated maps with randomly placed rooms. Static maps are statically laid out via the editor. Missions also store other attributes regardless of their type such as objectives, available weapons and characters used. Please see the editor to make sense of how missions work.
+
 **Map**: Maps are loaded from missions. Maps are little more than a collection of _tiles_, ordered left-to-right and top-to-bottom, in a rectangle.
+
 **Tile**: tiles are 16x12 chunks in the map. C-Dogs is a tile-based game; all game entities reside on a _tile_, and this is tracked in the tile's _things_ collection. As well as having a position attribute, when entities are moved, across different tiles, they are removed from the last tile they were on and added to the new tile.
+
 **Actor**: these are the _characters_ (PC and NPC) in the game. They can have _weapons_ and are manipulated using _commands_, which correspond to player controls. This resides in `actor.c/actor.h`. Refer to the various ai source files to see how the AI systems control actors - ultimately they return a set of commands.
+
 **Object/TObject**: these are the static, tile-based objects in the game, such as crates and barrels. Most are destructible, although some are just decorations (wreckages, marks on the ground/walls). Be aware that pickups (including keys) are not _objects_, even though they don't move.
+
 **MobileObject/TMobileObject**: these are all the moving objects, as well as pickups including keys. This includes things such as bullets, grenades, gas clouds, explosion clouds.
 
 ## Other key concepts
