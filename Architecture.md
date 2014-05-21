@@ -18,9 +18,13 @@ The `main()` function resides in `cdogs.c` at the bottom; this is where major co
 
 **Actor**: these are the _characters_ (PC and NPC) in the game. They can have _weapons_ and are manipulated using _commands_, which correspond to player controls. This resides in `actor.c/actor.h`. Refer to the various ai source files to see how the AI systems control actors - ultimately they return a set of commands.
 
-**Object/TObject**: these are the static, tile-based objects in the game, such as crates and barrels. Most are destructible, although some are just decorations (wreckages, marks on the ground/walls). Be aware that pickups (including keys) are not _objects_, even though they don't move.
+**Object/TObject**: these are the static, tile-based objects in the game, such as crates and barrels. Most are destructible, although some are just decorations (wreckages, marks on the ground/walls). Be aware that pickups (including keys) are not _objects_, even though they don't move. See `objs.c/h`.
 
-**MobileObject/TMobileObject**: these are all the moving objects, as well as pickups including keys. This includes things such as bullets, grenades, gas clouds, explosion clouds.
+**MobileObject/TMobileObject**: these are all the moving objects, as well as pickups including keys. This includes things such as bullets, grenades, gas clouds, explosion clouds. The code locations are currently spread between `objs.c/h` and `bullet_class.c/h`.
+
+**DrawBuffer**: for rendering, the process starts in `draw_buffer.c/h`. This works somewhat like a camera; a draw buffer is created at a certain offset (camera position), and the buffer is filled with a rectangular section from the _map_. The draw buffer also handles line-of-sight and drawing order.
+
+**Blitting, GraphicsDevice**: C-Dogs currently handles drawing by blitting pixels itself to a buffer in _GraphicsDevice_, and pushing it all at once to a single SDL_Surface. The various routines in `blit.c/h` work with _Pic_s and _PicOld_s, which are just pixel/palette arrays, and convert/push them to the graphics buffer. Some manipulation such as masking/tinting is available here. There are plans to convert this to more efficient use of SDL_Textures.
 
 ## Other key concepts
 **Coordinate systems**: C-Dogs has _three_ integer-based coordinate systems. All three are in screen coordinates, not world coordinates (i.e. down is positive Y). This is perhaps because it was written when floating-point was very slow, but it also helps keep the game deterministic, so no changes are planned. From big to small they are _tile coordinates_, _real coordinates_ and _full coordinates_. Tile coordinates determines which tile they are on. Real coordinates refer to pixel coordinates; anything rendered, and static entities use this system. Full coordinates subdivide real coordinates by 256 (or `<< 8` if you spot this in the code). Moving entities use this system so that smooth movement is possible. There are conversion routines found in `vector.c/h` to convert between coordinate systems.
