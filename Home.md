@@ -15,6 +15,8 @@
 - [Developer Getting Started: Linux](./Developer-Getting-Started:-Linux)
 - [Developer Getting Started: OSX Xcode](./Developer-Getting-Started:-OSX-Xcode)
 
+### [Architecture](./Architecture)
+
 ### Packaging
 - [Packaging: Windows](./Packaging: Windows)
 - [Packaging: Linux](./Packaging: Linux)
