@@ -5,6 +5,7 @@ The `main()` function resides in `cdogs.c` at the bottom; this is where major co
 
 ## What makes up the game
 [[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/architecture_game.png]]
+
 **Menus/Game Screens**: The game begins in a series of menus or game screens. Most of the menus are split between `menu.c/h` and `mainmenu.c/h`, where the former is mostly generic, and the latter creates the main menu system.
 
 **Config**: Inside the options menus, the user can change the game's config, which is stored in a global structure in `config.c/h`. Many of the game's components refer to this global structure, as a way of realising config changes.
