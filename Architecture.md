@@ -4,6 +4,7 @@ If you are unfamiliar with the codebase, this document will help you find your w
 The `main()` function resides in `cdogs.c` at the bottom; this is where major components are initialised and destroyed after the game ends. The game itself starts in the main menu, which leads to a series of game screens, which is probably not of interest at this point. The game loop is inside `game.c`, and is a typical update/render loop (except being very messy). If you are familiar with game programming patterns and are handy with a debugger, feel free to break into this and plug away.
 
 ## What makes up the game
+[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/architecture_game.png]]
 **Menus/Game Screens**: The game begins in a series of menus or game screens. Most of the menus are split between `menu.c/h` and `mainmenu.c/h`, where the former is mostly generic, and the latter creates the main menu system.
 
 **Config**: Inside the options menus, the user can change the game's config, which is stored in a global structure in `config.c/h`. Many of the game's components refer to this global structure, as a way of realising config changes.
