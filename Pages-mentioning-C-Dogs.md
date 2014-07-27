@@ -8,12 +8,12 @@
 
 ## Info
 
-- https://www.ohloh.net/p/cdogs-sdl-fork
-- https://freecode.com/projects/cdogs-sdl
+- https://www.openhub.net/p/cdogs-sdl-fork
 - https://en.wikipedia.org/wiki/C-Dogs
 - http://www.lgdb.org/game/c_dogs
 - http://forum.freegamedev.net/viewtopic.php?f=22&t=4654
 - http://osgameclones.com/
+- https://freecode.com/projects/cdogs-sdl (out of date)
 
 ## Downloads
 
