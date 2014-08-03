@@ -23,6 +23,6 @@
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_make.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/make.png)
 
-1. Run `cdogs-sdl`. You are ready to go!
+1. Run `cdogs-sdl` in src/ directory. You are ready to go!
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_debug.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/debug.png)
