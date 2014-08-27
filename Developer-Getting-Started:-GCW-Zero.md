@@ -14,4 +14,7 @@ No differences.
 1. Create a build folder, where all generated files will be placed: `mkdir gcw0build ; cd gcw0build`
 2. Run CMake with the Toolchain definition file: `cmake -DCMAKE_TOOLCHAIN_FILE="/opt/gcw0-toolchain/usr/share/buildroot/toolchainfile.cmake" ..` (Change the location if needed)
 3. Build it: `make`
+
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_make_gcw0.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/make_gcw0.png)
+
 There should be a `cdogs.opk` file now that can be deployed to your device.
