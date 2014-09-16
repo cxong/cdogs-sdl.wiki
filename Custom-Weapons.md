@@ -1,0 +1,3 @@
+C-Dogs SDL lets you create custom weapons for campaigns and dogfights. You can do this by defining your own **guns** and **bullets**, and optionally providing your own **graphics** and **sounds**. All the weapons in C-Dogs are implemented using the same system!
+
+There are two key concepts: **guns** _fire bullets_, and **bullets** _travel and hit things_. But did you know that bullets can also _fire guns_? This is how grenades work: when the grenade "bullets" reach the end of their range, they "fire" an "explosion gun", which in turn fires "explosion fireballs". Of course [it doesn't have to end there...](http://cxong.github.io/cdogs-sdl/progress/2014/06/09/crazy-weapons.html)
