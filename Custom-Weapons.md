@@ -7,7 +7,7 @@ Here's a big list of properties that you can set for guns and bullets:
 
 **guns.json**
 
-- **Pic** (string): what the player will hold. Values: "blaster", "knife", or "".
+- **Pic** (string): what the player will hold. Values: "knife", "blaster" or "".
 
   ![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/gun_pic.png)
 - **Name** (string): what the gun will be called, in menus and in the HUD. Must be unique!
