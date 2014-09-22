@@ -32,6 +32,7 @@ Most fields are optional; if omitted, their values come from the "defaultGun" de
 - **MuzzleHeight** (integer): how high the bullet will be fired at. Default is 10, which matches the gun the player is holding. If you want a bullet to come out at the player's feet (think dynamites, mines), use 0.
 - **Elevation**, or **ElevationLow** and **ElevationHigh** (integer): whether the bullet will be fired at an angle up or down. Positive means the bullet will travel upwards. Values are in 1/16th pixels. You can either use a single Elevation value, or provide both ElevationLow and ElevationHigh - the game will randomly choose values within that range every time the gun fires. Great for explosions and grenades when coupled with the bullet's Falling property. _Note: C-Dogs is a 2D game and bullet height has no effect on whether it will hit or not, it's mostly cosmetic! (but it does affect when the bullet hits the ground...)_
   ![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/gun_elevation.gif)
+
 - **MuzzleFlashParticle** (string): the name of the _particle_ that represents the muzzle flash. The particle must already exist in [`/data/particles.json`](https://github.com/cxong/cdogs-sdl/tree/master/data/particles.json), or provide your own in your `particles.json`. See **particles.json** for more details.
 
   ![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/gun_muzzle_flash.gif)
