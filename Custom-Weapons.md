@@ -6,11 +6,12 @@ There are two key concepts: **guns** _fire bullets_, and **bullets** _travel and
 Here's a big list of properties that you can set for guns and bullets:
 
 **guns.json**
+Most fields are optional; if omitted, their values come from the "defaultGun" definition in the game's `guns.json`.
 
 - **Pic** (string): what the player will hold. Values: "knife", "blaster" or "".
 
   ![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/gun_pic.png)
-- **Name** (string): what the gun will be called, in menus and in the HUD. Must be unique!
+- **Name** (string, required): what the gun will be called, in menus and in the HUD. Must be unique!
 
   ![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/gun_name.png)
 - **Bullet** (string): the name of the bullet that the gun will fire. Check out [`/data/bullets.json`](https://github.com/cxong/cdogs-sdl/blob/master/data/bullets.json), or if you're using custom bullets, make sure to provide one with this name in your `bullets.json`.
@@ -39,6 +40,47 @@ Here's a big list of properties that you can set for guns and bullets:
   ![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/gun_brass.gif)
 - **CanShoot** (boolean): whether you can fire this gun. "How can you possibly not fire a gun???" the answer is: the knife. This is only used for the knife.
 - **ShakeAmount** (integer): when the gun is fired, how much the screen will shake. Don't over-do this! Great for explosions, or very big guns.
+
+**bullets.json**
+
+- **Name** (string, required): unique bullet name, referred to by the guns.
+- **Pic** (object): describes the pictures used to draw this bullet. It has the following fields:
+  - **Type** (string): picture type; can be "Normal", "Directional", "Animated" or "AnimatedRandom"
+  - _(If Type is Normal)_: this means a single image is used. Include the following field:
+    - **Pic** (string): name of image file (without extension)
+  - _(If Type is Directional)_: this means a "directional" spritesheet image is used. The spritesheet must have 8 sprites, each representing a different direction, starting from up and continuing clockwise. Include the following field:
+    - **Sprites** (string): name of the spritesheet image file (without extension or dimensions). Note that spritesheet image files have filenames of the following form: `name_wxh.ext`. Specify only `name` for this spritesheet.
+  - _(If Type is Animated or AnimatedRandom)_: this means a spritesheet representing an animation is used. For AnimatedRandom, the frames are selected at random - good for flame animations. Include the following fields:
+    - **Count** (integer): start the animation before or after a number of ticks. If positive, the animation starts a number of ticks ahead. If negative, the animation does not start until a number of ticks has passed. Mainly used if you want to use an animation, but to have it start in the middle, or not to start until some time has passed.
+    - **TicksPerFrame** (integer): the frame rate of the animation, in terms of number of ticks per frame. The game uses 70FPS by default, so a TicksPerFrame of 2 means 35FPS.
+  - Either one of:
+    - **Mask** (hexadecimal string): represents a color to blend with the bullet pictures via [multiplication](https://en.wikipedia.org/wiki/Blend_modes#Multiply). To represent red, use the string "ff0000". Note: for best results, use a grayscale picture.
+    - **Tint** (array of floats length 3): represents a HSV. The picture is only used as a mask, and the tint is applied over the existing draw buffer. Good for smoke and transparency effects.
+- **ShadowSize** (array of integers length 2): represents width and height of a blob shadow. The shadow is only drawn if the bullet is off the ground. Great for grenades, to show how far off the ground the grenade is.
+- **Delay** (integer): number of ticks to delay updating this bullet - includes moving and collision. This value is typically the negative of Pic.Count so that delayed bullets aren't drawn until a certain time after the gun was fired.
+- **Speed**, or **SpeedLow** and **SpeedHigh** (integer): bullet speed, in terms of _1/256th pixels_ travelled per tick. That is, a Speed of 256 means the bullet will travel 1 pixel per tick. If SpeedLow/SpeedHigh are used, the game will randomly choose a speed within this range for each bullet.
+- **SpeedScale** (boolean): whether to scale the vertical speed to match the tile perspective. C-Dogs uses a slightly inclined top-down perspective: tiles are 16x12, or a 4:3 ratio. Setting SpeedScale to true will mean that the bullet's vertical speed is scaled to be 3/4 of its normal speed. Good for explosions, where the shape will be noticeable.
+- **Friction** (integer): how much the bullet will slow down by, in terms of _1/256th pixels_. Note: the "friction" will continue to apply after the bullet has stopped! Hint: use negative friction for acceleration.
+- **Range**, or **RangeLow** and **RangeHigh** (integer): number of ticks the bullet will stay alive for (if not destroyed by collisions). To calculate the actual range of the bullet, multiply Range by Speed.
+- **Power** (integer): amount of damage the bullet will cause on collision. Note: push-back scales by power as well as speed. Note: bullets that don't disappear after collisions will keep dealing this much damage, as long as the player is overlapping with the bullet.
+- **Size** (array of integers length 2): width and height of bullet; affects collisions.
+- **Special** (string): if the bullet's damage has special properties. Can be "Flame" (target turns red), "Poison" (target turns green and starts taking poison damage), "Petrify" (target turns gray and freezes), or "Confuse" (target turns purple and has their directions reversed).
+- **HurtAlways** (boolean): whether the bullet hurts all players, even friendly players. Good for explosions and other "dangerous" weapons, but be careful - players don't like team kills!
+- **Persists** (boolean): whether the bullet stays alive even after hitting players and objects. Good for fireballs and gas clouds.
+- **Spark** (string): the name of the particle that will be drawn when the bullet hits things. Check out [`/data/particles.json`](https://github.com/cxong/cdogs-sdl/blob/master/data/particles.json), or if you're using custom bullets, make sure to provide one with this name in your `particles.json`.
+- **HitSounds** (object): specifies sounds to play when the bullet hits various items. Use the filename of the sound, without the file extension. Check out [`/sounds`](https://github.com/cxong/cdogs-sdl/tree/master/sounds), or if you're using custom sounds, make sure to provide one with this name in your `/sounds` folder. Using different sounds for different hits is recommended as it gives useful feedback to players. It has the following fields:
+  - **Object** (string): when the bullet hits in-game objects like crates and barrels.
+  - **Flesh** (string): when the bullet hits players.
+  - **Wall** (string): when the bullet hits walls.
+- **WallBounces** (boolean): whether the bullet bounces off walls, instead of being destroyed.
+- **HitsObjects** (boolean): whether the bullet can hit objects, or go through them.
+- **Falling** (object): properties that control whether the bullet falls as if by gravity, and falling-related properties such as bouncing. It has the following fields:
+  - **GravityFactor** (integer): multiplication factor for gravity. 1 is normal gravity. Higher values means the bullet will fall quicker.
+  - **FallsDown** (boolean): whether the bullet is allowed to fall downwards. If false, bullet may still be affected by gravity, but it can only slow its ascent.
+  - **DestroyOnDrop** (boolean): whether the bullet is destroyed as soon as it hits the ground.
+  - **Bounces** (boolean): whether the bullet bounces up off the ground. If false, the bullet will stay on the ground after it lands.
+- **SeekFactor** (integer): enables heat-seeking, using a division factor. Higher values means the bullet will seek with less speed.
+- **Erratic** (boolean): whether the bullet flies around randomly. Only used for the browny gun.
 
 ## Sample
 
