@@ -80,8 +80,12 @@ Most fields are optional; if omitted, their values come from the "defaultGun" de
   - **FallsDown** (boolean): whether the bullet is allowed to fall downwards. If false, bullet may still be affected by gravity, but it can only slow its ascent.
   - **DestroyOnDrop** (boolean): whether the bullet is destroyed as soon as it hits the ground.
   - **Bounces** (boolean): whether the bullet bounces up off the ground. If false, the bullet will stay on the ground after it lands.
+  - **DropGuns** (array of gun names): the guns to fire when this bullet drops to the ground. Hint: used by molotov.
 - **SeekFactor** (integer): enables heat-seeking, using a division factor. Higher values means the bullet will seek with less speed.
 - **Erratic** (boolean): whether the bullet flies around randomly. Only used for the browny gun.
+- **OutOfRangeGuns** (array of gun names): the guns to fire when this bullet goes out of range, i.e. reaches end of life. Good for grenades.
+- **HitGuns** (array of gun names): the guns to fire when this bullet hits something - player, object or wall.
+- **ProximityGuns** (array of gun names): the guns to fire when any player comes within 1 tile distance of the bullet. Used for the proximity mine.
 
 ## Sample
 
