@@ -28,3 +28,9 @@ No differences.
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_make_gcw0.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/make_gcw0.png)
 
 There should be a `cdogs.opk` file now that can be deployed to your device.
+
+## Notes
+
+If you get weird errors about the compiler being broken, note that the toolchain is 32-bit, which means its binaries are incompatible with 64-bit OS unless you install 32-bit compatibility libraries. With Debian/Ubuntu, run this:
+
+    sudo apt-get install ia32-libs
