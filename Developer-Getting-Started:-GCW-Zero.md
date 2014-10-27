@@ -6,6 +6,16 @@ Therefore most of the [instructions from the Linux guide](Developer-Getting-Star
 Instead of installing the SDL libraries for your host machine, you need to setup the GCW-Zero Toolchain, it will include the needed libraries.
 
 Instructions and download here: http://www.gcw-zero.com/develop
+Reproduced here for convenience:
+> Download the latest toolchain
+
+> Become root
+
+> Run the following commands:
+
+    mkdir -p /opt
+    cd /opt
+    tar jxvf /path/where/you/downloaded/opendingux-gcw0-toolchain.date.tar.bz2
 
 ## Clone repo
 No differences.
