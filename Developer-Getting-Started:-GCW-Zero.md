@@ -27,7 +27,7 @@ No differences.
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_make_gcw0.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/make_gcw0.png)
 
-There should be a `cdogs.opk` file now that can be deployed to your device.
+There should be a `cdogs-sdl.opk` file now that can be deployed to your device.
 
 ## Notes
 
