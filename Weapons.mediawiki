@@ -8,9 +8,9 @@
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/knife.gif]]
 |Knife
-|?
+|High
 |Touch
-|?
+|High
 |0
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/machinegun.gif]]
@@ -18,68 +18,68 @@
 |10
 |60
 |768
-|?
+|1
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/powergun.gif]]
 |Power gun
 |20
 |90
 |1024
-|?
+|2
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/flamer.gif]]
 |Flamer
 |12
 |30
 |384
-|?
+|1
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/snipergun.gif]]
-|Sniper gun
+|Sniper rifle
 |50
 |30
 |1024
-|?
+|5
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/shotgun.gif]]
 |Shotgun
 |15 (x5)
 |50
 |640
-|?
+|5
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/grenades.gif]]
 |Grenades
 |Explosion
 |Grenade
 |Grenade (384)
-|?
+|20
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/shrapnelbombs.gif]]
 |Shrapnel bomb
 |Shrapnel
 |Shrapnel
 |Grenade (384)
-|?
+|20
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/molotovs.gif]]
 |Molotovs
 |Fire
 |Molotovs
 |Grenade (384)
-|?
+|20
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/dynamite.gif]]
 |Dynamite
 |Explosion
 |0
 |0
-|?
+|7
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/proxmine.gif]]
 |Prox mine
 |Explosion
 |0
 |0
-|?
+|10
 |}
