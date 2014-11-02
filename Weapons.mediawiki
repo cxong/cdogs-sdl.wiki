@@ -51,21 +51,21 @@
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/grenades.gif]]
 |Grenades
 |Explosion
-|Grenade
+|Medium
 |Grenade (384)
 |20
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/shrapnelbombs.gif]]
 |Shrapnel bomb
-|Shrapnel
-|Shrapnel
+|40 (x16)
+|Medium
 |Grenade (384)
 |20
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/molotovs.gif]]
 |Molotovs
 |Fire
-|Molotovs
+|Short
 |Grenade (384)
 |20
 |-
