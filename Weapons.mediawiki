@@ -10,7 +10,7 @@
 |Knife
 |High
 |Touch
-|High
+|0
 |0
 |-
 |[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/machinegun.gif]]
