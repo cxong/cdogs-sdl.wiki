@@ -58,3 +58,42 @@ For the bullets (`bullets.json`):
 - **Speed**
 - **Range**: how much time, in terms of game ticks, this bullet stays alive for.
 - **Power**: a.k.a. damage
+
+Let's add some of those attributes now:
+
+`guns.json`
+
+    {
+      "Version": 1,
+      "Guns": [
+        {
+          "Name": "My Gun",
+          "Bullet": "my_bullet",
+          "Cost": 6,
+          "Lock": 100,
+          "Sound": "launch"
+        }
+      ]
+    }
+
+`bullets.json`
+
+    {
+      "Version": 1,
+      "Bullets": [
+        {
+          "Name": "my_bullet",
+          "Pic": {
+            "Type": "Normal",
+            "Pic": "molotov"
+          },
+          "Speed": 400,
+          "Range": 60,
+          "Power": 0
+        }
+      ]
+    }
+
+[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/walkthrough/game1.gif]]
+
+We're getting somewhere now.
