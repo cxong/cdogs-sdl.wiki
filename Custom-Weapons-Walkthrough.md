@@ -44,3 +44,17 @@ At this point we can actually load this campaign up in game, and try out our new
 [[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/walkthrough/shoot_nothing.png]]
 
 ... and it does nothing except make a lot of noise. We need to fill out those gun and bullet attributes now.
+
+### Add basic attributes
+There's a big list of [gun and bullet attributes here](Custom-Weapons). No matter what weapon you make however, you'll probably want to change these:
+
+For the guns (`guns.json`):
+- **Cost**: how much score each shot costs
+- **Lock**: how much time between shots, in terms of game ticks. This controls rate of fire.
+- **Sound**: the sound that this gun makes. Different guns should make different sounds!
+
+For the bullets (`bullets.json`):
+- **Pic**: probably the most important, what the bullet will look like. There's actually several different types of structures you can use here, from basic images to animations. The most common types would be "Normal" and "Directional".
+- **Speed**
+- **Range**: how much time, in terms of game ticks, this bullet stays alive for.
+- **Power**: a.k.a. damage
