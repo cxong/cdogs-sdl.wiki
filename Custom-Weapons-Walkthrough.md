@@ -172,3 +172,103 @@ Let's put those values in and see what we get:
     }
 
 [[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/walkthrough/game2.gif]]
+
+### Custom graphics and sounds
+
+You are not limited to the built-in sounds and graphics; you can provide your own inside custom campaigns. All graphics should go in a `graphics/` subfolder, and sounds in `sounds/`, and they are referred to by file name (without extension). Sprite sheets are also supported but must be named with the frame width and height in the file name, in the form of `filename_WxH.ext`. Let's go through these by adding some custom graphics/sound attributes.
+
+`guns.json`
+
+- **Sound**: let's give the gun a unique sound, to make it sound more like launching something out of a pipe. We'll use an uncorking sound slowed down.
+- **MuzzleFlashParticle**: to further reinforce the launcher idea, we'll use a custom muzzle flash that's long and thin. As the name suggests though, this will refer to a particle, which is specified in a `particles.json` file, described a bit later.
+
+`bullets.json`
+
+- **Pic**: let's change our bullet picture, to an animation to give it more interest. We'll use a rotating crystal animation, resized to suit.
+
+[[https://raw.github.com/cxong/cdogs-sdl/master/missions/techdemo/funwithguns/graphics/crystal.png]]
+
+`particles.json`
+
+This will be the perfect time to introduce particles. Particles are temporary images or animations that appear in the game, which mostly has no effect on gameplay. It is used for many things - brass, blood splatter, sparks - but in this exercise, it will be used for the muzzle flash. The muzzle flash special in that it requires a *directional* particle - one with 8 frames, one for each direction in the game, starting from up and continuing clockwise.
+
+Create a `particles.json` file, alongside the other json files, and fill it with the following contents:
+
+    {
+      "Version": 1,
+      "Particles": [
+        {
+          "Name": "muzzle_flash_my_gun",
+          "Sprites": "muzzle_flash_thin",
+          "Mask": "ccccff",
+          "Range": 5
+        }
+      ]
+    }
+
+**Sprites** is what the image file will be named, minus the width/height and extension parts. **Mask** is a hexadecimal number representing RGB - here we're using a slight blue tint. **Range** is how many game ticks this particle will live for.
+
+Here's what the muzzle flash image itself looks like:
+
+[[https://raw.github.com/cxong/cdogs-sdl/master/missions/techdemo/funwithguns/graphics/muzzle_flash_thin_32x32.png]]
+
+Let's look at the files we should have now:
+
+[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/walkthrough/files_all.png]]
+
+*Note that the `.txt` files are not necessary - they contain license information.*
+
+`guns.json`
+
+    {
+      "Version": 1,
+      "Guns": [
+        {
+          "Name": "My Gun",
+          "Bullet": "my_bullet",
+          "Cost": 6,
+          "Lock": 100,
+          "Sound": "bottle_pop",
+          "ReloadSound": "package_r",
+          "ReloadLead": 15,
+          "Recoil": 0.4,
+          "Elevation": 20,
+          "MuzzleFlashParticle": "muzzle_flash_my_gun"
+        }
+      ]
+    }
+
+`bullets.json`
+
+    {
+      "Version": 1,
+      "Bullets": [
+        {
+          "Name": "my_bullet",
+          "Pic": {
+            "Type": "Animated",
+            "Sprites": "crystal",
+            "TicksPerFrame": 8
+          },
+          "Speed": 400,
+          "Range": 60,
+          "Power": 0,
+          "ShadowSize": [4, 3],
+          "Size": [4, 4],
+          "Spark": "",
+          "HitSounds": {
+            "Object": "",
+            "Flesh": "",
+            "Wall": "bounce"
+          },
+          "WallBounces": true,
+          "HitsObjects": false,
+          "Falling": {
+            "GravityFactor": 1,
+            "Bounces": true
+          }
+        }
+      ]
+    }
+
+[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/walkthrough/game3.gif]]
