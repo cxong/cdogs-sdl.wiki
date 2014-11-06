@@ -192,7 +192,7 @@ You are not limited to the built-in sounds and graphics; you can provide your ow
 
 - **Pic**: let's change our bullet picture, to an animation to give it more interest. We'll use a rotating crystal animation, resized to suit.
 
-[[https://raw.github.com/cxong/cdogs-sdl/master/missions/techdemo/funwithguns.cdogscpn/graphics/crystal.png]]
+[[https://raw.github.com/cxong/cdogs-sdl/master/missions/techdemo/funwithguns.cdogscpn/graphics/crystal_8x8.png]]
 
 `particles.json`
 
