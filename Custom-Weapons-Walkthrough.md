@@ -2,7 +2,7 @@ This page will walk through the process of creating a custom weapon.
 
 Here's what we'll be making:
 
-[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/walkthrough/game3.gif]]
+[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/walkthrough/game4.gif]]
 
 A booby trap that is disguised as a health pickup, but once a player gets close it explodes!
 
