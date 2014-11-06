@@ -6,6 +6,7 @@
 ## More Info
 - [Classic Maps](./Classic Maps)
 - [Static Maps](./Static Maps)
+- [Custom Weapons](./Custom-Weapons)
 
 ## Developers
 
