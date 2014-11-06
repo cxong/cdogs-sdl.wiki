@@ -1,5 +1,11 @@
 This page will walk through the process of creating a custom weapon.
 
+Here's what we'll be making:
+
+[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/walkthrough/game3.gif]]
+
+A booby trap that is disguised as a health pickup, but once a player gets close it explodes!
+
 ### Start with a campaign
 Let's start with a blank campaign. This one is very basic and will simply let us try the weapon out. There are a few scattered map objects that we can blow up.
 
@@ -272,3 +278,116 @@ Let's look at the files we should have now:
     }
 
 [[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/walkthrough/game3.gif]]
+
+### Bullets that shoot more bullets
+
+Now for the interesting part: we want the bullet to deploy a booby trap at the end. To facilitate this, we can have the bullets fire pseudo-guns, which in turn fire bullets themselves. This way we can get complex guns like grenades and explosions. The way this ties together is this:
+
+- Our main gun fires a grenade
+- The grenade, at end of its range, fires a gun that deploys a single booby trap
+- The booby trap (which is a special bullet) has a proximity trigger, that when triggered fires an explosion gun
+- The explosion gun in turn fires a bunch of explosion fireballs
+
+To make things easier, we'll just reuse the fire explosion built in the game, as used by weapons like the molotov. Of course you can provide your own custom weapons if you want to. This means we need to add two things: the booby trap gun, and the booby trap bullet.
+
+For our bullet, we'll need this new attribute:
+
+- **OutOfRangeGuns**: these are the guns that will fire when the bullet goes out of range. We'll want it to fire the booby trap gun.
+
+For the booby trap gun, we'll need the following new attributes:
+
+- **MuzzleHeight**: this determines the height above ground that the bullet will shoot out from. Normally this is the height of the player's barrel, which is 10. 0 is on the ground, and is what we'll use.
+
+Also note that we'll need to add this gun in a different section in JSON: "PseudoGuns" instead of "Guns". This way it won't show up in weapon menus.
+
+For the booby trap itself, these attributes:
+
+- **Range**: set this to -1, which means this bullet never goes out of range.
+- **Persists**: so this bullet stays alive even if touched by players or objects.
+- **ProximityGuns**: these are the guns that will fire when a player comes within 1 tile distance away from this bullet. We want the booby trap to set off a fire explosion.
+
+This would also be a good time to use better names for all our guns and bullets! (Note that if you rename the weapon after it's already being used in missions, you'll need to add them again in the editor.)
+
+Here's our final files:
+
+`guns.json`
+
+    {
+      "Version": 1,
+      "Guns": [
+        {
+          "Name": "Booby Trap",
+          "Bullet": "booby_trap_pod",
+          "Cost": 6,
+          "Lock": 100,
+          "Sound": "bottle_pop",
+          "ReloadSound": "package_r",
+          "ReloadLead": 15,
+          "Recoil": 0.4,
+          "Elevation": 20,
+          "MuzzleFlashParticle": "muzzle_flash_thin"
+        }
+      ],
+      "PseudoGuns": [
+        {
+          "Name": "booby_trap_deployer",
+          "Bullet": "booby_trap",
+          "Sound": "puff",
+          "MuzzleHeight": 0
+        }
+      ]
+    }
+
+`bullets.json`
+
+    {
+      "Version": 1,
+      "Bullets": [
+        {
+          "Name": "booby_trap_pod",
+          "Pic": {
+            "Type": "Animated",
+            "Sprites": "crystal",
+            "TicksPerFrame": 8
+          },
+          "Speed": 400,
+          "Range": 60,
+          "Power": 0,
+          "ShadowSize": [4, 3],
+          "Size": [4, 4],
+          "Spark": "",
+          "HitSounds": {
+            "Object": "",
+            "Flesh": "",
+            "Wall": "bounce"
+          },
+          "WallBounces": true,
+          "HitsObjects": false,
+          "Falling": {
+            "GravityFactor": 1,
+            "Bounces": true
+          },
+          "OutOfRangeGuns": [
+            "booby_trap_deployer"
+          ]
+        },
+        {
+          "Name": "booby_trap",
+          "Pic": {
+            "Type": "Normal",
+            "Pic": "health"
+          },
+          "Range": -1,
+          "Persists": true,
+          "ProximityGuns": [
+            "fire_explosion"
+          ]
+        }
+      ]
+    }
+
+[[https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/walkthrough/game4.gif]]
+
+Et voila! Good luck in making your own custom weapons!
+
+*The booby trap weapon is available in the mission `techdemo/funwithguns.cdogscpn`.*
