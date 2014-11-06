@@ -192,7 +192,7 @@ You are not limited to the built-in sounds and graphics; you can provide your ow
 
 - **Pic**: let's change our bullet picture, to an animation to give it more interest. We'll use a rotating crystal animation, resized to suit.
 
-[[https://raw.github.com/cxong/cdogs-sdl/master/missions/techdemo/funwithguns/graphics/crystal.png]]
+[[https://raw.github.com/cxong/cdogs-sdl/master/missions/techdemo/funwithguns.cdogscpn/graphics/crystal.png]]
 
 `particles.json`
 
@@ -216,7 +216,7 @@ Create a `particles.json` file, alongside the other json files, and fill it with
 
 Here's what the muzzle flash image itself looks like:
 
-[[https://raw.github.com/cxong/cdogs-sdl/master/missions/techdemo/funwithguns/graphics/muzzle_flash_thin_32x32.png]]
+[[https://raw.github.com/cxong/cdogs-sdl/master/missions/techdemo/funwithguns.cdogscpn/graphics/muzzle_flash_thin_32x32.png]]
 
 Let's look at the files we should have now:
 
