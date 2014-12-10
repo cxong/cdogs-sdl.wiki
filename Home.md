@@ -29,6 +29,7 @@
     [How to use cmake](http://rachid.koucha.free.fr/tech_corner/cmake_manual.html)
 - [Release notes style](./Release-Notes-Style)
 - [Commit messages](./Commit-Messages)
+- [Coding Style](./Coding-Style)
 - [Version numbering](./Version-numbering)
 - [Making Releases](./Making-Releases)
 - [Pages mentioning C Dogs](./Pages-mentioning-C-Dogs)
