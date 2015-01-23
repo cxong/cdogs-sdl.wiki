@@ -20,14 +20,22 @@ Code sample:
         // ...
     }
 
-    void FooFrobnicate(Foo *f, void *d)
+    static void HelpMe(void);
+    void FooFrobnicate(Foo *f, const Defibrillator *d)
     {
+        const int w = 3;
         for (int i = 0; i < d->bar; i++)
         {
-            if (i == 0)
+            if (i == w)
             {
                 Frobnicate();
             }
+        }
+        HelpMe();
+    }
+    static void HelpMe(void)
+    {
+        printf("Uh oh\n");
     }
 
 ### General guidelines
