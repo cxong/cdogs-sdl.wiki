@@ -26,5 +26,5 @@ These principles lead to a number of consequences. Here are some examples:
 
 - Don't tweak or change the original weapons. Prefer to create new versions of them, and give the players the choice to use them if they really want to.
 - When adding new weapons, don't include them in original campaigns. Don't mix them in with the original weapons unless they are balanced.
-- Try not to break the config. Provide conversion functions so that old configs are seamlessly upgraded to the latest versions.
+- ~~Try not to break the config. Provide conversion functions so that old configs are seamlessly upgraded to the latest versions.~~ This was abandoned due to inconvenience. Besides, preserving old configs is not a very useful feature; it's much more important to be compatible with old campaigns. Configs are automatically migrated for all C-Dogs SDL versions though.
 - Use versioning to make sure the old campaigns continue to work, even as new campaign formats are made.
