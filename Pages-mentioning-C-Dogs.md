@@ -20,7 +20,7 @@
 - http://games.softpedia.com/get/Freeware-Games/C-Dogs-SDL.shtml
 
 ## Original, other versions/ports etc.
-
+- http://www.playdeb.net/game/cdogs-sdl
 - http://boards.dingoonity.org/gcw-releases/c-dogs-sdl/
 - http://haikuware.com/directory/view-details/games/2d/c-dogs-sdl
 - http://db.tigsource.com/games/c-dogs
