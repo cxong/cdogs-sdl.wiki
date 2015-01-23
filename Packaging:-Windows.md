@@ -1,3 +1,5 @@
+Packaging for Windows is not trivial; the binaries produced by Visual Studio are not compatible with Windows XP, an important target platform. It is theoretically possible to set up Visual Studio to produce XP-compatible binaries, but due to an incompatibility with the SDL libraries, this approach cannot be used. Hence, the packaging instructions here use MinGW to produce the binaries and Visual Studio to complete the package. These steps must be followed carefully and in the exact order shown.
+
 ## Prerequisites
 - [Visual Studio developer setup](wiki/Developer Getting Started: Visual Studio)
 - [MinGW developer setup](wiki/Developer Getting Started: MinGW)
