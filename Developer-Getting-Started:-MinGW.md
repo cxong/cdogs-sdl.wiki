@@ -38,21 +38,14 @@ These instructions install SDL libraries into MinGW, but unfortunately CMake's W
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_mingw_envvar.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_mingw_envvar.png)
 
 ## Run CMake
-_CMake MinGW support is buggy; make sure to follow these instructions carefully!_
 
-1. Run CMake in Windows: for "Where is the source code:" and "Where to build the binaries:" input `C:\cdogs-sdl`
+1. Simply run `C:\cdogs-sdl\make.bat`
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_dialog_mingw.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_dialog_mingw.png)
-1. Click "Configure", choosing `MinGW Makefiles`; click Finish.
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_mingw_make_bat.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/mingw_make_bat.png)
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_generator_mingw.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_generator_mingw.png)
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_configure_mingw.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_configure_mingw.png)
-1. Open MinGW shell and navigate to `/c/cdogs-sdl`. Run `./make.sh` and C-Dogs SDL should configure and build.
-
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_make_mingw.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/make_mingw.png)
-1. If the last step didn't work (perhaps the wrong order was followed), open CMake Windows and select `File > Delete Cache`, and start this section over.
+1. If the last step didn't work, open CMake Windows and select `File > Delete Cache`, and start this section over.
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_delete_cache.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_delete_cache.png)
-1. Run `cdogs-sdl`. You are ready to go!
+1. Run `c:\cdogs-sdl\src\cdogs-sdl.exe`. You are ready to go!
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_vs_debug.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/vs_debug.png)
