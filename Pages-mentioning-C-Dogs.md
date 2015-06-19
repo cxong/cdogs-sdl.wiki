@@ -22,7 +22,6 @@
 ## Original, other versions/ports etc.
 - http://www.playdeb.net/game/cdogs-sdl
 - http://boards.dingoonity.org/gcw-releases/c-dogs-sdl/
-- http://haikuware.com/directory/view-details/games/2d/c-dogs-sdl
 - http://db.tigsource.com/games/c-dogs
 - http://www.dosgamesarchive.com/download/c-dogs/
 - http://cyberdogs2001.tripod.com/cdogs.htm
