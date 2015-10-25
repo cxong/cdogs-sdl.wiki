@@ -1,3 +1,5 @@
+> WARNING: This document is out of date; C-Dogs SDL is now built using SDL2. Please check back later for updated instructions.
+
 ## Prerequisites
 - Git client ([GitHub for Mac](http://mac.github.com/))
 - [CMake](http://www.cmake.org/)
