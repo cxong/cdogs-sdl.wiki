@@ -1,10 +1,8 @@
-> WARNING: This document is out of date; C-Dogs SDL is now built using SDL2. Please check back later for updated instructions.
-
 ## Prerequisites
 - Git client ([GitHub for Mac](http://mac.github.com/))
 - [CMake](http://www.cmake.org/)
-- [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12)
-- [SDL 1.2](http://www.libsdl.org/release/SDL-1.2.15.dmg),  [SDL_mixer 1.2](http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-1.2.12.dmg), [SDL_image 1.2](http://www.libsdl.org/projects/SDL_image/release/SDL_image-1.2.12.dmg) (download and copy frameworks into `/Library/Frameworks`, see the READMEs for more details)
+- Xcode
+- [SDL 2](https://www.libsdl.org/download-2.0.php),  [SDL_mixer 2](http://www.libsdl.org/projects/SDL_mixer), [SDL_image 2](http://www.libsdl.org/projects/SDL_image) (download and copy frameworks into `/Library/Frameworks`, see the READMEs for more details)
 
 ## Clone repo: GitHub for Mac
 #### Repo URL: https://github.com/cxong/cdogs-sdl.git
@@ -39,7 +37,3 @@
 1. Click the Run button to compile and run. You are ready to go!
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_xcode_debug.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/xcode_debug.png)
-
-## Misc
-
-If the project won't build because certain SDL library headers cannot be found (e.g. sdl_mixer.h or sdl_net.h), try copying them from the Headers folder into SDL's Headers folder. E.g. for `sdl_mixer.h`, copy it from `/Library/Frameworks/SDL_mixer.framework/Headers` to `/Library/Frameworks/SDL.framework/Headers`.
