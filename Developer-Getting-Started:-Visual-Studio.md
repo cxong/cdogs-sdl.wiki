@@ -1,3 +1,5 @@
+> WARNING: This document is out of date; C-Dogs SDL is now built using SDL2. Please check back later for updated instructions.
+
 _Warning: using these instructions will not create a binary that is compatible with Windows XP! For releases, please follow the [MinGW](./Developer Getting Started: MinGW) instructions._
 
 _Please note that Visual Studio 2013 is required! C-Dogs SDL is C99, which is unsupported by older Visual Studios._
