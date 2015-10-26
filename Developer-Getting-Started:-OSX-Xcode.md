@@ -37,3 +37,7 @@
 1. Click the Run button to compile and run. You are ready to go!
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_xcode_debug.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/xcode_debug.png)
+
+## If Xcode crashes when running
+
+This is most likely due to SDL2 framework not being signed properly; Xcode will crash when encountering an unsigned framework. See this page for a workaround: http://stackoverflow.com/a/24559954/2038264
