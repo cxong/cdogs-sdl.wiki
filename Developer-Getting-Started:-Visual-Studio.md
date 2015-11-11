@@ -1,5 +1,3 @@
-> WARNING: This document is out of date; C-Dogs SDL is now built using SDL2. Please check back later for updated instructions.
-
 _Warning: using these instructions will not create a binary that is compatible with Windows XP! For releases, please follow the [MinGW](./Developer Getting Started: MinGW) instructions._
 
 _Please note that Visual Studio 2013 is required! C-Dogs SDL is C99, which is unsupported by older Visual Studios._
@@ -7,8 +5,8 @@ _Please note that Visual Studio 2013 is required! C-Dogs SDL is C99, which is un
 ## Prerequisites
 - Git client ([GitHub for Windows](http://windows.github.com/))
 - [CMake](http://www.cmake.org/)
-- [Visual Studio (2013 and above)](https://www.microsoft.com/visualstudio/eng/)
-- SDL development libraries: [SDL 1.2](http://www.libsdl.org/release/SDL-devel-1.2.15-VC.zip), [SDL_mixer 1.2](http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-devel-1.2.12-VC.zip), [SDL_image 1.2](http://www.libsdl.org/projects/SDL_image/release/SDL_image-devel-1.2.12-VC.zip), [SDL_net 1.2](http://www.libsdl.org/projects/SDL_net/release/SDL_net-devel-1.2.8-VC.zip)
+- [Visual Studio 2013](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
+- SDL development libraries: [SDL2](http://www.libsdl.org/release/SDL2-devel-2.0.3-VC.zip), [SDL2_mixer](http://www.libsdl.org/projects/SDL_mixer/release/SDL2_mixer-devel-2.0.0-VC.zip), [SDL2_image](http://www.libsdl.org/projects/SDL_image/release/SDL2_image-devel-2.0.0-VC.zip)
 
 ## Clone repo: GitHub for Windows
 _[Instructions for TortoiseGit](./Clone-repo:-TortoiseGit) are also available; these are not recommended_
@@ -29,10 +27,10 @@ _[Instructions for TortoiseGit](./Clone-repo:-TortoiseGit) are also available; t
 ## Install SDL development libraries
 
 1. Choose a location for the SDL libraries (e.g. `C:\dev`).
-1. Copy the contents of the SDL_1.2.XX subfolder to `C:\dev` (so you should have the folders `C:\dev\include`, `C:\dev\lib` etc.)
+1. Copy the contents of the SDL2_2.0.XX subfolder to `C:\dev` (so you should have the folders `C:\dev\include`, `C:\dev\lib` etc.)
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_copy.png)
-1. Do the same for the other SDL libraries (e.g. SDL_mixer), combining the contents of the include and lib folders.
+1. Do the same for the other SDL2 libraries (e.g. SDL2_mixer), combining the contents of the include and lib folders.
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_mixer_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_mixer_copy.png)
 1. In `C:\dev\lib`, there are `x86` and `x64` versions of the same libraries. Copy the `.lib` files in `x86` to the `lib` folder.
@@ -49,10 +47,8 @@ _[Instructions for TortoiseGit](./Clone-repo:-TortoiseGit) are also available; t
 1. Run CMake: for "Where is the source code:" and "Where to build the binaries:" input `C:\cdogs-sdl`
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_dialog.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_dialog.png)
-1. Click "Configure", choosing the right Visual Studio version (e.g. VS2012 is VS11); click Finish
+1. Click "Configure", choosing Visual Studio 2013; click Finish
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_generator.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_generator.png)
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_configure.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_configure.png)
 1. Click "Generate"; you should now see Visual Studio projects in `C:\cdogs-sdl`.
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_generate.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_generate.png)
