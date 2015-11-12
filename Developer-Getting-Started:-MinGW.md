@@ -1,10 +1,8 @@
-> WARNING: This document is out of date; C-Dogs SDL is now built using SDL2. Please check back later for updated instructions.
-
 ## Prerequisites
 - Git client ([GitHub for Windows](http://windows.github.com/))
 - [CMake](http://www.cmake.org/)
 - [MinGW](http://mingw.org/)
-- SDL development libraries: [SDL 1.2](http://www.libsdl.org/release/SDL-devel-1.2.15-VC.zip), [SDL_mixer 1.2](http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-devel-1.2.12-VC.zip), [SDL_image 1.2](http://www.libsdl.org/projects/SDL_image/release/SDL_image-devel-1.2.12-VC.zip)
+- SDL development libraries: [SDL2](http://www.libsdl.org/release/SDL2-devel-2.0.3-mingw.tar.gz), [SDL2_image](http://www.libsdl.org/projects/SDL_image/release/SDL2_image-devel-2.0.0-mingw.tar.gz), [SDL2_mixer](http://www.libsdl.org/projects/SDL_mixer/release/SDL2_mixer-devel-2.0.0-mingw.tar.gz)
 
 ## Clone repo: GitHub for Windows
 _[Instructions for TortoiseGit](./Clone-repo:-TortoiseGit) are also available; these are not recommended_
@@ -23,9 +21,7 @@ _[Instructions for TortoiseGit](./Clone-repo:-TortoiseGit) are also available; t
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_clone_contents.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/clone_contents.png)
 
 ## Install SDL development libraries
-These instructions install SDL libraries into MinGW, but unfortunately CMake's Windows SDL support is quite poor, so these instructions are also designed to support CMake as well. Please make sure these instructions are followed correctly and in order!
-
-1. From the contents of the SDL-1.2.XX package, copy the contents of `bin` to `C:\MinGW\bin`, `include` into `C:\MinGW\include`, and `lib` into `C:\MinGW\lib` (so you should have the files `C:\MinGW\bin\sdl-config`, `C:\MinGW\include\SDL\SDL.h`, `C:\MinGW\lib\libSDL.dll.a` etc.)
+1. From the contents of the SDL-2.0.XX package, copy the contents of `bin` to `C:\MinGW\bin`, `include` into `C:\MinGW\include`, and `lib` into `C:\MinGW\lib` (so you should have the files `C:\MinGW\bin\sdl-config`, `C:\MinGW\include\SDL\SDL.h`, `C:\MinGW\lib\libSDL.dll.a` etc.)
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_mingw_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_mingw_copy.png)
 1. Do the same for SDL_mixer and SDL_image, combining the contents of the include and lib folders. However, you should also copy the DLLs e.g. `SDL_mixer.dll` to `C:\MinGW` for CMake's benefit.
