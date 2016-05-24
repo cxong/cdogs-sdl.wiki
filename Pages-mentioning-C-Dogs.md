@@ -25,3 +25,4 @@
 - http://db.tigsource.com/games/c-dogs
 - http://www.dosgamesarchive.com/download/c-dogs/
 - http://cyberdogs2001.tripod.com/cdogs.htm
+- http://www.c-dogs.8m.com
