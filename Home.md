@@ -3,10 +3,11 @@
 - [Weapons](./Weapons)
 - [Development Plan](./Development-Plan)
 
-## More Info
-- [Classic Maps](./Classic Maps)
-- [Static Maps](./Static Maps)
+## Level Editing
+- [Classic Maps](./Classic-Maps)
+- [Static Maps](./Static-Maps)
 - [Custom Weapons](./Custom-Weapons)
+- [Tile Editing Tips](./Tile-Editing-Tips)
 
 ## Developers
 
