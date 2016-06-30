@@ -36,3 +36,7 @@ Refer to this ASCII diagram for the wall relations:
 - Make sure the textures tile properly. For continuous textures, GIMP has a [Make-Seamless plugin](https://docs.gimp.org/en/plug-in-make-seamless.html) which is a crude way of making it tile-able four-ways. For more control, e.g. two-way tiling, [do this manually](https://www.gimp.org/tutorials/Tileable_Textures/): copy the texture and move it so that the seam is in the middle, and paint the seam away.
 - For floor tiles, use `tile/tile/` as a template ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/tile/tile/normal.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/tile/tile/shadow.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/tile/tile/alt1.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/tile/tile/alt2.png)
 - For wall tiles, use `wall/plasteel/` as a template ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/wall/plasteel/o.png) ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/wall/plasteel/w.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/wall/plasteel/h.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/wall/plasteel/e.png)
+- The lighting is from the top-left, so
+  - Top/left edges should be bright, top-left corners should be brightest
+  - bottom/right edges should be dark, bottom-right corners should be darkest
+  - The top of wall tiles should be brighter than the front
