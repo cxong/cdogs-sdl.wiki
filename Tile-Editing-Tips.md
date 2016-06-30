@@ -2,6 +2,8 @@
 
 - Tiles are 16x12 ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/tile/tile/normal.png)
 - Wall tiles are 16x24, exactly two tiles tall ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/wall/plasteel/o.png)
+- Tiles should be completely grey - they will be dynamically tinted with custom colours in-game. That is, their R, G, B values should equal.
+- Some tiles have two colours ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/tile/checker/normal.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/wall/steelwood/o.png) - they use the "alt" colour in the editor. The areas that should use the "alt" colour should be in a shade of red - no G or B values.
 - There are 4 types of floor/room tiles:
   - **normal** ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/tile/tile/normal.png)
   - **shadow** ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/tile/tile/shadow.png) - same as normal tiles but rendered when there's a wall above it, casting a shadow. In GIMP, use the [Brightness-Contrast tool](https://docs.gimp.org/en/gimp-tool-brightness-contrast.html) and set Brightness to -50.
