@@ -7,7 +7,7 @@
 - [Classic Maps](./Classic-Maps)
 - [Static Maps](./Static-Maps)
 - [Custom Weapons](./Custom-Weapons)
-- [Tile Editing Tips](./Tile-Editing-Tips)
+- [Tile Editing](./Tile-Editing)
 
 ## Developers
 
