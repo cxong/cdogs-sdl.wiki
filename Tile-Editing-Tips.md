@@ -17,11 +17,11 @@
 
 Refer to this ASCII diagram for the wall relations:
 
-    nw-h--e
+    nw-e     o
     |
-    v--ne
-    |  |
-    sw-st-nt-ne
+    v     n
+    |     |
+    sw-h--x--ne
           |  |
           wt-et
           |  |
