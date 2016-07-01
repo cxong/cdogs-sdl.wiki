@@ -1,6 +1,6 @@
 # General Info
 
-- Tiles are 16x12 ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/tile/tile/normal.png)
+- Floor/room tiles are 16x12 ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/tile/tile/normal.png)
 - Wall tiles are 16x24, exactly two tiles tall ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/wall/plasteel/o.png)
 - Tiles should be completely grey - they will be dynamically tinted with custom colours in-game. That is, their R, G, B values should equal.
 - Some tiles have two colours ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/tile/checker/normal.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/wall/steelwood/o.png) - they use the "alt" colour in the editor. The areas that should use the "alt" colour should be in a shade of red - no G or B values.
@@ -32,6 +32,11 @@ Refer to this ASCII diagram for the wall relations:
        s
 
 - Note that wall tiles with walls below them will be half height (16x12) since the side of the wall is obscured by the wall below.
+- Door tiles have variable size and are currently not tinted. Doors should have minimal colour, because there are 4 colour-coded versions corresponding to the keys. There are the following tiles:
+  - Horizontal doors ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/door/office/normal_h.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/door/office/yellow_h.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/door/office/green_h.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/door/office/blue_h.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/door/office/red_h.png)
+  - Vertical doors ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/door/office/normal_v.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/door/office/yellow_v.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/door/office/green_v.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/door/office/blue_v.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/door/office/red_v.png) - these are usually skinnier than the standard 16x12 tile size, but they will be centre-aligned
+  - Open tiles ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/door/office/open_h.png)![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/door/office/open_v.png) - these are displayed when the door is open, at the feet of the doors. For single-tile vertical doors, these aren't shown because they are obscured by the wall below.
+  - Wall tile ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/door/office/wall.png) - these are shown on the top-most tile of a vertical wall when it is open; it represents a socket on the wall where the door slides (or retracts into?). They are variable size but will be horizontally centred and bottom aligned.
 
 # Tips
 
