@@ -67,7 +67,8 @@ Most fields are optional; if omitted, their values come from the "defaultGun" de
 - **Range**, or **RangeLow** and **RangeHigh** (integer): number of ticks the bullet will stay alive for (if not destroyed by collisions). To calculate the actual range of the bullet, multiply Range by Speed.
 - **Power** (integer): amount of damage the bullet will cause on collision. Note: bullets that don't disappear after collisions will keep dealing this much damage, as long as the player is overlapping with the bullet.
 - **Mass** (float): affects push-back when hitting a target character. Note: push-back also scales by speed. Hint: mass can also be negative, which causes the target to be pulled towards the shooter...
-  ![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/scorpion_spear.gif)
+
+  ![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/custom_weapons/bullet_mass.gif)
 
 - **Size** (array of integers length 2): width and height of bullet; affects collisions.
 - **Special** (string): if the bullet's damage has special properties. Can be "Flame" (target turns red), "Poison" (target turns green and starts taking poison damage), "Petrify" (target turns gray and freezes), or "Confuse" (target turns purple and has their directions reversed).
