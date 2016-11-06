@@ -1,5 +1,5 @@
 ## Build DMG
-1. Follow the [OSX developer setup](wiki/Developer-Getting-Started:-OSX-Xcode) instructions.
+1. Follow the [OSX developer setup](./Developer-Getting-Started:-OSX-Xcode) instructions.
 
 1. Build the `package` target.
 
