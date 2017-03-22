@@ -12,7 +12,7 @@
 ## Developers
 
 ### Getting Started
-- [Developer Getting Started: MinGW](./Developer Getting Started: MinGW)
+- [Developer Getting Started: MinGW](./Developer-Getting-Started:-MinGW)
 - [Developer Getting Started: Visual Studio](./Developer-Getting-Started:-Visual-Studio)
 - [Developer Getting Started: Linux](./Developer-Getting-Started:-Linux)
 - [Developer Getting Started: OSX Xcode](./Developer-Getting-Started:-OSX-Xcode)
@@ -21,9 +21,9 @@
 ### [Architecture](./Architecture)
 
 ### Packaging
-- [Packaging: Windows](./Packaging: Windows)
-- [Packaging: Linux](./Packaging: Linux)
-- [Packaging: OSX](./Packaging: OSX)
+- [Packaging: Windows](./Packaging:-Windows)
+- [Packaging: Linux](./Packaging:-Linux)
+- [Packaging: OSX](./Packaging:-OSX)
 
 ### Other
 - CMake
