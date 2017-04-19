@@ -61,5 +61,5 @@ For round objects in particular, there is a secondary light from the bottom-left
 For tall objects and pickups, there's a drop shadow to the bottom-right, 1px thick (unless the object is taller), pure black.
 
 ![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/keys/dungeon/blue.png)
-![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/keys/dungeon/bottle.png)
-![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/keys/dungeon/disk1.png)
+![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/bottle.png)
+![](https://github.com/cxong/cdogs-sdl/blob/master/graphics/disk1.png)
