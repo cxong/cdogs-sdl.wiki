@@ -8,6 +8,7 @@
 - [Static Maps](./Static-Maps)
 - [Custom Weapons](./Custom-Weapons)
 - [Tile Editing](./Tile-Editing)
+- [Spriting](./Spriting)
 
 ## Developers
 
