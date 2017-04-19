@@ -8,7 +8,7 @@
 - [Static Maps](./Static-Maps)
 - [Custom Weapons](./Custom-Weapons)
 - [Tile Editing](./Tile-Editing)
-- [Spriting](./Spriting)
+- [Spriting](https://github.com/cxong/cdogs-sdl/blob/master/graphics/README.md)
 
 ## Developers
 
