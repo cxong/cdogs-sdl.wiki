@@ -37,9 +37,6 @@
 - [Making Releases](./Making-Releases)
 - [Pages mentioning C Dogs](./Pages-mentioning-C-Dogs)
 
-## Other Pages
-- [Issue Priority Categories](./Issue-Priority-Categories)
-
 ## Deprecated
 - [Developer Getting Started: Haiku](./Developer-Getting-Started:-Haiku)
 - [Release notes](./Release-Notes)
