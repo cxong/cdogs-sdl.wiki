@@ -5,8 +5,8 @@ _Please note that Visual Studio 2013 is required! C-Dogs SDL is C99, which is un
 ## Prerequisites
 - Git client ([GitHub for Windows](http://windows.github.com/))
 - [CMake](http://www.cmake.org/)
-- [Visual Studio 2013](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
-- SDL development libraries: [SDL2](http://www.libsdl.org/release/SDL2-devel-2.0.3-VC.zip), [SDL2_mixer](http://www.libsdl.org/projects/SDL_mixer/release/SDL2_mixer-devel-2.0.0-VC.zip), [SDL2_image](http://www.libsdl.org/projects/SDL_image/release/SDL2_image-devel-2.0.0-VC.zip)
+- [Visual Studio 2013+](https://www.visualstudio.com/downloads/)
+- SDL development libraries: [SDL2](http://www.libsdl.org/release), [SDL2_mixer](http://www.libsdl.org/projects/SDL_mixer/release), [SDL2_image](http://www.libsdl.org/projects/SDL_image/release)
 
 ## Clone repo: GitHub for Windows
 _[Instructions for TortoiseGit](./Clone-repo:-TortoiseGit) are also available; these are not recommended_
