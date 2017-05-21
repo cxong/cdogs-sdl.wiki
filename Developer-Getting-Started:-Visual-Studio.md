@@ -6,7 +6,7 @@ _For pre-2017 Visual Studios, see [Visual Studio Setup](./Visual Studio Setup)._
 
 ## Prerequisites
 - Git client ([GitHub for Windows](http://windows.github.com/))
-- [Visual Studio 2013+](https://www.visualstudio.com/downloads/)
+- [Visual Studio 2017](https://www.visualstudio.com/downloads/)
 - SDL development libraries: [SDL2](http://www.libsdl.org/release), [SDL2_mixer](http://www.libsdl.org/projects/SDL_mixer/release), [SDL2_image](http://www.libsdl.org/projects/SDL_image/release)
 
 ## Clone repo: GitHub for Windows
