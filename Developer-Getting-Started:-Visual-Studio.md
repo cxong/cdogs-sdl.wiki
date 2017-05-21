@@ -2,9 +2,10 @@ _Warning: using these instructions will not create a binary that is compatible w
 
 _Please note that Visual Studio 2013 is required! C-Dogs SDL is C99, which is unsupported by older Visual Studios._
 
+_For pre-2017 Visual Studios, see [Visual Studio Setup](./Visual Studio Setup)._
+
 ## Prerequisites
 - Git client ([GitHub for Windows](http://windows.github.com/))
-- [CMake](http://www.cmake.org/)
 - [Visual Studio 2013+](https://www.visualstudio.com/downloads/)
 - SDL development libraries: [SDL2](http://www.libsdl.org/release), [SDL2_mixer](http://www.libsdl.org/projects/SDL_mixer/release), [SDL2_image](http://www.libsdl.org/projects/SDL_image/release)
 
@@ -43,18 +44,8 @@ _[Instructions for TortoiseGit](./Clone-repo:-TortoiseGit) are also available; t
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_envvar.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_envvar.png)
 
-## Run CMake
-1. Run CMake: for "Where is the source code:" and "Where to build the binaries:" input `C:\cdogs-sdl`
-
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_dialog.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_dialog.png)
-1. Click "Configure", choosing Visual Studio 2013; click Finish
-
-1. Click "Generate"; you should now see Visual Studio projects in `C:\cdogs-sdl`.
-
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_cmake_generate.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/cmake_generate.png)
-
 ## Visual Studio
-1. Open `C:\cdogs-sdl\cdogs-sdl.sln`
+1. Open `C:\cdogs-sdl`
 1. Set the `cdogs-sdl` project as the startup project
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_vs_startup_project.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/vs_startup_project.png)
