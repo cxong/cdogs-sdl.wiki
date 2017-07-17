@@ -2,9 +2,6 @@
 
 - http://cxong.github.io/cdogs-sdl/
 - https://github.com/cxong/cdogs-sdl
-- https://groups.google.com/forum/#!forum/c-dogs-sdl
-- http://sourceforge.net/projects/c-dogs-sdl
-- http://play.google.com/store/apps/details?id=com.knepe.cdogs
 
 ## Info
 
@@ -14,6 +11,7 @@
 - http://forum.freegamedev.net/viewtopic.php?f=22&t=4654
 - http://osgameclones.com/
 - https://freecode.com/projects/cdogs-sdl (out of date)
+- http://www.hardcoregaming101.net/cdogs/cdogs.htm
 
 ## Downloads
 
