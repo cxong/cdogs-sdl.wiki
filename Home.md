@@ -35,7 +35,6 @@
 - [Coding Style](./Coding-Style)
 - [Version numbering](./Version-numbering)
 - [Making Releases](./Making-Releases)
-- [Pages mentioning C Dogs](./Pages-mentioning-C-Dogs)
 
 ## Deprecated
 - [Developer Getting Started: Haiku](./Developer-Getting-Started:-Haiku)
