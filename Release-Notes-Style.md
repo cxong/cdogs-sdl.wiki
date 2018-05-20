@@ -1,11 +1,21 @@
-Release notes should only show **public/user visible changes**, of the form:
+Release notes should only show **public/user visible changes**, using this template:
 
-    <Project name> <version number>
-    ===============================
-    <Optional summary in 10 words or less>
-    * <list>
-    * <of>
-    * <changes>
+> Title is version number
+
+    <Short summary in 10 words or less>
+
+    ## Campaigns
+    * New campaigns if any (#issue number)
+
+    ## Game
+    * Remove <...> (#issue number)
+    * Add <blah>
+    * Fix <foo>
+    * Improve <something>
+    * Change <something else>
+
+    ## Editor
+    * Another list of changes
 
 The changes should be of this form:
 `* <description> (#<issue number>)`
@@ -18,17 +28,6 @@ Of the following types, grouped by type, and in this order, and in the following
     * Change feature ("Change <feature changes>")
 
 Changes of the same type should be ordered relative to their impact on users.
-
-Example
-=======
-
-    Foobar 1.3.2
-    ============
-    * Add support for Windows 8 (#123)
-    * Fix dropping signals when walking backwards (#42)
-    * Fix typo in help file (#1)
-    * Improve responsiveness of menus
-    * Change background color to blue
 
 What (not) to include?
 ======================
