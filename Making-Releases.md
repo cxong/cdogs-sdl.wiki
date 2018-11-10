@@ -6,7 +6,6 @@
 1. Test under platforms: Windows XP, Windows Vista/7/8/10, Linux, macOS, GCW-Zero
    - Test both game and editor
 1. Make new blog post at http://cxong.github.io/cdogs-sdl/
-1. Update the version number in `_config.yml` so that the download links are updated
-1. Make and include any screenshots showing new features
-1. GCW-Zero: make release announcement at http://boards.dingoonity.org/gcw-releases/c-dogs-sdl
+   - Update the version number in `_config.yml` so that the download links are updated
+   - Make and include any screenshots showing new features
 1. Spread the word!
