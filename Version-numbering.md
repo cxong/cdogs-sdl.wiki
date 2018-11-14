@@ -1,30 +1,29 @@
-C-Dogs SDL uses four numbers separated by periods, with trailing zeros omitted. Conform to [Semantic Versioning](http://semver.org/) where possible.
+C-Dogs SDL uses 3 numbers separated by periods.
 
-`<zero>.<major>.<minor>.<patch>`
-
-### Zero
-Not sure when this will ever change to 1. An alternative is to drop the zero and shift all numbers up.
+`<major>.<minor>.<patch>`
 
 ### Major
-- Backwards-incompatible features
 - Major changes in gameplay
+- New major components
 
 ### Minor
-- Backwards-compatible features
-- Minor changes in gameplay
-- Changes in non-gameplay aspects
+- New features
+- New content
 
 ### Patch
-- Backwards-compatible bug fixes
-- Changes in non-gameplay aspects that are rarely used, or affect small portion of users
+- Bug fixes
 
 ### Issues
-There's a lot of gray area in what constitutes a major/minor/patch, plus other issues not covered. Here's a list:
+The numbers should work like SemVer, but we're not using SemVer. It is a versioning system better suited for libraries where compatibility matters. C-Dogs SDL is a game so what matters is how the changes feel to the player.
 
-- Don't skip numbers
-- Numbers don't flow over or have an upper limit; e.g. 0.11.93 is perfectly valid, and is before 0.12 and after 0.2
-- Don't "version match" some other product
-- For ports, if there are zero changes to the existing packages, no new version is necessary. In practice this is very rare; ports usually entail at least trivial changes to common code, so the patch number should be incremented.
-- The significance of features should be judged from the perspective of users, not developers.
-- What about major, backwards-incompatible changes to non-gameplay features? E.g. breaking the config, breaking file formats, completely new menu system. Technically these warrant a major version increment, but these changes should be avoided, and made backwards-compatible where possible. Try to avoid unless absolutely necessary.
-- Only increment one number per release. E.g. do not go from 0.5 to 0.6.1.
+It can be unclear when a new feature becomes major enough to warrant a major version bump. These would be things so big and awesome that it warrants anyone who's played the game in the past to come back and revisit it. So things like new campaigns, or a new multiplayer mode, might be cool it won't be exciting enough for everyone.
+
+Here's a non-exhaustive list of examples:
+
+- [New editor](https://github.com/cxong/cdogs-sdl/issues/57) (i.e. [version 0.5](https://github.com/cxong/cdogs-sdl/milestone/8), should have been a major version bump)
+- [Network multiplayer](https://github.com/cxong/cdogs-sdl/issues/36) (i.e. [version 0.6](https://github.com/cxong/cdogs-sdl/milestone/19). Also should have been a major version bump)
+- [Cyberdogs](https://github.com/cxong/cdogs-sdl/issues/71)
+
+### Note
+
+We used to use [Semantic Versioning](http://semver.org/) but not anymore for versions >=1.
