@@ -48,11 +48,11 @@ _[Instructions for TortoiseGit](./Clone-repo:-TortoiseGit) are also available; t
 1. Open `C:\cdogs-sdl`
 1. Right click the `CMakeLists.txt` file and select `Generate Cache`
 
-     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_vs_generate.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/vs_generate.png)
+     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_vs_generate.jpg)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/vs_generate.png)
 
 1. Set the `cdogs-sdl` project as the startup project
 
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_vs_startup_project.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/vs_startup_project.png)
+    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_vs_startup_project.jpg)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/vs_startup_project.png)
 1. Press F5 to compile and run. You are ready to go!
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_vs_debug.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/vs_debug.png)
