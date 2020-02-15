@@ -1,7 +1,3 @@
-_Warning: using these instructions will not create a binary that is compatible with Windows XP! For releases, please follow the [MinGW](./Developer-Getting-Started:-MinGW) instructions._
-
-_Please note that Visual Studio 2013 is required! C-Dogs SDL is C99, which is unsupported by older Visual Studios._
-
 _For pre-2017 Visual Studios, see [Visual Studio Setup](./Visual-Studio-Setup)._
 
 ## Prerequisites
