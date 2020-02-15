@@ -13,7 +13,6 @@
 ## Developers
 
 ### Getting Started
-- [Developer Getting Started: MinGW](./Developer-Getting-Started:-MinGW)
 - [Developer Getting Started: Visual Studio](./Developer-Getting-Started:-Visual-Studio)
 - [Developer Getting Started: Linux](./Developer-Getting-Started:-Linux)
 - [Developer Getting Started: OSX Xcode](./Developer-Getting-Started:-OSX-Xcode)
