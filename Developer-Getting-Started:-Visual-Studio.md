@@ -2,50 +2,15 @@ _For pre-2017 Visual Studios, see [Visual Studio Setup](./Visual-Studio-Setup)._
 
 ## Prerequisites
 - Git client ([GitHub for Windows](http://windows.github.com/))
-- [Visual Studio 2017](https://www.visualstudio.com/downloads/)
-- SDL development libraries: [SDL2](http://www.libsdl.org/release), [SDL2_mixer](http://www.libsdl.org/projects/SDL_mixer/release), [SDL2_image](http://www.libsdl.org/projects/SDL_image/release)
+- [Visual Studio 2019](https://www.visualstudio.com/downloads/)
+- [CMake](https://cmake.org)
+- [vcpkg](https://github.com/microsoft/vcpkg)
 
-## Clone repo: GitHub for Windows
-_[Instructions for TortoiseGit](./Clone-repo:-TortoiseGit) are also available; these are not recommended_
-#### Repo URL: https://github.com/cxong/cdogs-sdl.git
-1. Optional: for the purposes of this walkthrough, the clone location is `C:\cdogs-sdl`. To make GitHub for Windows automatically clone to this location, set the default storage directory to `C:\`.
-
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_gh_windows_options.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/gh_windows_options.png)
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_gh_storage_directory.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/gh_storage_directory.png)
-
-1. Click the "Clone in Windows" button in the repo website.
-
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_gh_clone_in_windows.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/gh_clone_in_windows.png)
-
-1. You should now see the repo contents in `C:\cdogs-sdl`
-
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_clone_contents.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/clone_contents.png)
-
-## Install SDL development libraries
-
-1. Choose a location for the SDL libraries (e.g. `C:\dev`).
-1. Copy the contents of the SDL2_2.0.XX subfolder to `C:\dev` (so you should have the folders `C:\dev\include`, `C:\dev\lib` etc.)
-
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_copy.png)
-1. Do the same for the other SDL2 libraries (e.g. SDL2_mixer), combining the contents of the include and lib folders.
-
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_mixer_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_mixer_copy.png)
-1. In `C:\dev\lib`, there are `x86` and `x64` versions of the same libraries. Copy the `.lib` files in `x86` to the `lib` folder.
-
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_x86_lib_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_x86_lib_copy.png)
-1. Copy the `.dll` files to the `C:\cdogs-sdl\src` folder
-
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_dll_copy.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_dll_copy.png)
-1. Create an environment variable `SDLDIR` that points to `C:\dev`
-
-    [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_sdl_envvar.png)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/sdl_envvar.png)
-
-## Visual Studio
-1. Open `C:\cdogs-sdl`
-1. Right click the `CMakeLists.txt` file and select `Generate Cache`
-
-     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_vs_generate.jpg)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/vs_generate.png)
-
+1. Clone repo
+1. Setup vcpkg
+1. Run `vcpkg install sdl2 sdl2-image sdl2-mixer`
+1. Generate the project using CMake, with `-DCMAKE_TOOLCHAIN_FILE=C:/Users/User/Documents/GitHub/vcpkg/scripts/buildsystems/vcpkg.cmake` (replace with your installed location as prompted by `vcpkg integrate install`
+1. Open the generated `.sln` file using Visual Studio
 1. Set the `cdogs-sdl` project as the startup project
 
     [![](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/tn_vs_startup_project.jpg)](https://raw.github.com/cxong/cdogs-sdl/master/wiki/images/getting_started/vs_startup_project.png)
