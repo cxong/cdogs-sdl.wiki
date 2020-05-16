@@ -1,6 +1,6 @@
 ## Prerequisites
 - cmake
-- libsdl2-dev, libsdl2-image-dev, libsdl2-mixer-dev
+- libsdl2-dev, libsdl2-image-dev, libsdl2-mixer-dev libgtk-3-dev
 - build-essential
 - ninja-build (optional for faster builds; requires cmake version >= 2.8.8)
 
