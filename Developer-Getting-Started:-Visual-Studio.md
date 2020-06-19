@@ -5,10 +5,13 @@ _For pre-2017 Visual Studios, see [Visual Studio Setup](./Visual-Studio-Setup)._
 - [Visual Studio 2019](https://www.visualstudio.com/downloads/)
 - [CMake](https://cmake.org)
 - [vcpkg](https://github.com/microsoft/vcpkg)
+- python
+  - pip install protobuf
 
 1. Clone repo
 1. Setup vcpkg
-1. Run `vcpkg install sdl2 sdl2-image sdl2-mixer`
+1. Run `vcpkg install sdl2 sdl2-image sdl2-mixer protobuf`
+1. Install python; run `pip install protobuf`
 1. Generate the project using CMake, with `-DCMAKE_TOOLCHAIN_FILE=C:/Users/User/Documents/GitHub/vcpkg/scripts/buildsystems/vcpkg.cmake` (replace with your installed location as prompted by `vcpkg integrate install`
    - Note: make sure you match the generated project architecture with the SDL architecture; see https://stackoverflow.com/a/28370892/2038264
 
