@@ -3,6 +3,7 @@
 - libsdl2-dev, libsdl2-image-dev, libsdl2-mixer-dev libgtk-3-dev
 - build-essential
 - ninja-build (optional for faster builds)
+- protobuf-compiler version 3
 
 #### Repo URL: https://github.com/cxong/cdogs-sdl.git
 1. Clone the repo to a location (e.g. `~/cdogs-sdl`) using `git clone https://github.com/cxong/cdogs-sdl.git`
