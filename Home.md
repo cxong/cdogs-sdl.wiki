@@ -34,6 +34,7 @@
 - [Coding Style](./Coding-Style)
 - [Version numbering](./Version-numbering)
 - [Making Releases](./Making-Releases)
+- [Rendering with blender on WSL](./Rendering-with-blender-on-WSL)
 
 ## Deprecated
 - [Developer Getting Started: Haiku](./Developer-Getting-Started:-Haiku)
