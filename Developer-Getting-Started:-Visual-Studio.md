@@ -13,6 +13,7 @@ _For pre-2017 Visual Studios, see [Visual Studio Setup](./Visual-Studio-Setup)._
 1. Run `vcpkg install sdl2 sdl2-image sdl2-mixer protobuf`
 1. Install python; run `pip install protobuf`
 1. Generate the project using CMake, with `-DCMAKE_TOOLCHAIN_FILE=C:/Users/User/Documents/GitHub/vcpkg/scripts/buildsystems/vcpkg.cmake` (replace with your installed location as prompted by `vcpkg integrate install`
+   - Example: `cmake -DCMAKE_TOOLCHAIN_FILE=C:/Users/User/Documents/GitHub/vcpkg/scripts/buildsystems/vcpkg.cmake . -A x64`
    - Note: make sure you match the generated project architecture with the SDL architecture; see https://stackoverflow.com/a/28370892/2038264
 
 1. Open the generated `.sln` file using Visual Studio
