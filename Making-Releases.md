@@ -7,7 +7,6 @@
 1. Test under platforms: Windows XP, Windows Vista/7/8/10, Linux, macOS
    - Test both game and editor
 1. Make new blog post at http://cxong.github.io/cdogs-sdl/
-   - Update the version number in `_config.yml` so that the download links are updated
    - Make and include any screenshots showing new features
 1. Update release in itch.io (TODO: butler CI)
 1. Spread the word!
