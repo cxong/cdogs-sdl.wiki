@@ -8,5 +8,4 @@
    - Test both game and editor
 1. Make new blog post at http://cxong.github.io/cdogs-sdl/
    - Make and include any screenshots showing new features
-1. Update release in itch.io (TODO: butler CI)
 1. Spread the word!
