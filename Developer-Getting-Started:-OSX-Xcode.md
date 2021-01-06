@@ -3,6 +3,8 @@
 - [CMake](http://www.cmake.org/)
 - Xcode
 - [SDL 2](https://www.libsdl.org/download-2.0.php),  [SDL_mixer 2](http://www.libsdl.org/projects/SDL_mixer), [SDL_image 2](http://www.libsdl.org/projects/SDL_image) (download and copy frameworks into `/Library/Frameworks`, see the READMEs for more details OR use build/macosx/install-sdl2.sh script to do it)
+- protoc version 3.6 (https://github.com/protocolbuffers/protobuf)
+- `python3 -m pip install protobuf`
 
 ## Clone repo: GitHub for Mac
 #### Repo URL: https://github.com/cxong/cdogs-sdl.git
