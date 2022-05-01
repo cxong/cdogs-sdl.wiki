@@ -2,7 +2,7 @@
    - Also update `build/linux/io.github.cxong.cdogs-sdl.appdata.xml` with release version
 1. [Make a GitHub release](https://github.com/cxong/cdogs-sdl/releases) ([instructions](https://github.com/blog/1547-release-your-software)) ([release notes style](./Release-Notes-Style)), mark as pre-release
    - Separate Game and Editor sections
-   - Look at the [release milestone](https://github.com/cxong/cdogs-sdl/milestones) as well as [commits since the last release](https://github.com/cxong/cdogs-sdl/commits/master) for changes, and write the release notes
+   - Look at the [project](https://github.com/cxong/cdogs-sdl/projects/2) as well as [commits since the last release](https://github.com/cxong/cdogs-sdl/commits/master) for changes, and write the release notes
    - Windows, macOS, Linux platforms will be automatically built by Github Actions / Appveyor
 1. Test under platforms: Windows XP, Windows Vista/7/8/10, Linux, macOS
    - Test both game and editor
