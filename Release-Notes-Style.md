@@ -5,12 +5,12 @@ Release notes should only show **public/user visible changes**, using this templ
     <Short summary in 10 words or less>
 
     ## Campaigns
-    * New campaigns if any (#issue number)
+    * New campaigns if any #issue number
 
     ## Game
-    * Remove <...> (#issue number)
+    * Remove <...> #issue number (reported by @user1)
     * Add <blah>
-    * Fix <foo>
+    * Fix <foo> (@user2)
     * Improve <something>
     * Change <something else>
 
@@ -18,7 +18,7 @@ Release notes should only show **public/user visible changes**, using this templ
     * Another list of changes
 
 The changes should be of this form:
-`* <description> (#<issue number>)`
+`* <description> #<issue number>`
 Of the following types, grouped by type, and in this order, and in the following format:
 
     * Add/remove support ("Add/Remove support for <platform>")
