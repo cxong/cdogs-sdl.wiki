@@ -8,4 +8,4 @@
    - Test both game and editor
 1. Make new blog post at http://cxong.github.io/cdogs-sdl/
    - Make and include any screenshots showing new features
-1. Spread the word!
+1. Post on Masto, spread the word!
