@@ -27,7 +27,7 @@ Refer to this ASCII diagram for the wall relations:
           |  |
           wt-et
           |  |
-    w--h--st-sw
+    w--nt-st-sw
        |
        s
 
